@@ -1,0 +1,52 @@
+{
+  "slug": "golpe-do-consorcio",
+  "title": "Golpe do consórcio",
+  "voice": {
+    "engine": "voicestudio",
+    "voiceName": "Will – Slow, Confident and Distant",
+    "language": "Portuguese (Brazil)",
+    "speed": 1.0
+  },
+  "gapAfterSceneSec": 0.35,
+  "scenes": [
+    {
+      "id": "s01-gancho",
+      "label": "Gancho",
+      "narration": "Prometeram que você seria contemplado em um consórcio em poucos dias? Cuidado! Você pode estar sendo vítima de um golpe."
+    },
+    {
+      "id": "s02-promessa",
+      "label": "A promessa",
+      "narration": "Tudo começa com uma promessa tentadora: crédito aprovado, contemplação garantida e dinheiro liberado rapidamente."
+    },
+    {
+      "id": "s03-como-funciona",
+      "label": "Como funciona",
+      "narration": "A vítima paga uma entrada acreditando que terá acesso imediato ao crédito. Mas, depois do pagamento, descobre que contratou uma cota de consórcio sem garantia de contemplação imediata."
+    },
+    {
+      "id": "s04-juridico",
+      "label": "Explicação jurídica",
+      "narration": "No consórcio tradicional, a contemplação ocorre por sorteio ou lance, conforme as regras contratuais. Promessas enganosas podem caracterizar publicidade enganosa e violação dos direitos do consumidor."
+    },
+    {
+      "id": "s05-o-que-fazer",
+      "label": "O que fazer",
+      "narration": "Se isso aconteceu com você, guarde os comprovantes, contratos, anúncios e conversas. Essas provas podem ser fundamentais para analisar seus direitos e buscar uma solução."
+    },
+    {
+      "id": "s06-encerramento",
+      "label": "Encerramento",
+      "narration": "Cada caso precisa ser analisado individualmente. Conhecer seus direitos é o primeiro passo para se proteger. Compartilhe este vídeo com quem precisa dessa informação."
+    }
+  ],
+  "highlightTerms": [
+    "golpe",
+    "contemplação garantida",
+    "crédito aprovado",
+    "publicidade enganosa",
+    "seus direitos",
+    "comprovantes",
+    "cuidado"
+  ]
+}

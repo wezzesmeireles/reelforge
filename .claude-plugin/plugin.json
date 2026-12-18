@@ -1,0 +1,10 @@
+{
+  "name": "reelforge",
+  "description": "Forja vídeos verticais animados (Reels, TikTok, Shorts) do roteiro ao MP4 masterizado, com Remotion e ElevenLabs.",
+  "version": "1.0.0",
+  "author": { "name": "wezzesmeireles" },
+  "homepage": "https://github.com/wezzesmeireles/reelforge",
+  "repository": "https://github.com/wezzesmeireles/reelforge",
+  "license": "MIT",
+  "keywords": ["video", "remotion", "reels", "tiktok", "shorts", "elevenlabs"]
+}

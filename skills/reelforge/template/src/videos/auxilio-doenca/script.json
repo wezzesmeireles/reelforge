@@ -1,0 +1,38 @@
+{
+  "slug": "auxilio-doenca",
+  "title": "Auxílio-doença: você pode ter direito",
+  "voice": { "provider": "elevenlabs", "voiceName": "Paulo – Expressive and Confident" },
+  "gapAfterSceneSec": 0.35,
+  "scenes": [
+    {
+      "id": "s01-gancho",
+      "label": "Gancho",
+      "narration": "Ficou doente ou sofreu um acidente e não consegue trabalhar? Calma! Você pode ter direito ao auxílio-doença do INSS."
+    },
+    {
+      "id": "s02-o-que-e",
+      "label": "O que é",
+      "narration": "Hoje, o nome oficial é auxílio por incapacidade temporária. Ele é pago quando você fica incapaz para o trabalho por mais de quinze dias seguidos."
+    },
+    {
+      "id": "s03-quem-tem-direito",
+      "label": "Quem tem direito",
+      "narration": "Em regra, é preciso ser segurado do INSS e ter doze contribuições. Mas, em caso de acidente, doença do trabalho e algumas doenças graves, essa carência não é exigida."
+    },
+    {
+      "id": "s04-quem-paga",
+      "label": "Quem paga",
+      "narration": "Tem carteira assinada? A empresa paga os primeiros quinze dias. A partir do décimo sexto dia, o pagamento é feito pelo INSS."
+    },
+    {
+      "id": "s05-como-pedir",
+      "label": "Como pedir",
+      "narration": "O pedido é feito pelo aplicativo ou site Meu INSS. Tenha em mãos um atestado ou laudo médico, com o CID, a data de início e o tempo de afastamento."
+    },
+    {
+      "id": "s06-negado",
+      "label": "Pedido negado e encerramento",
+      "narration": "Teve o pedido negado? Ainda é possível recorrer ou buscar seus direitos na Justiça. Cada caso precisa ser analisado. Compartilhe com quem precisa dessa informação."
+    }
+  ]
+}
