@@ -1,6 +1,6 @@
 ---
 name: reelforge
-description: Forja vídeos verticais animados de ~60 s (Reels, TikTok, Shorts; 1080×1920, PT-BR) do roteiro ao MP4 masterizado. Usa motion design com personagem ilustrado vivendo a história, narração gerada pelo próprio Claude no ElevenLabs (via navegador do app ou API), legendas palavra a palavra, efeitos sonoros e trilha original, render no Remotion e master em -14 LUFS. Use sempre que o usuário pedir um vídeo, reels, tiktok, short, "vídeo animado", "roteiro + vídeo", explainer ou conteúdo vertical sobre qualquer tema, mesmo sem citar Remotion ou ElevenLabs. Use também para refazer, ajustar cenas ou re-renderizar um vídeo feito com ela.
+description: Forja Reels/TikTok/Shorts animados de ~60 s (1080×1920, PT-BR) sobre QUALQUER nicho — finanças, saúde, tecnologia, receitas, curiosidades, marketing, educação, direito, produtos do roteiro ao MP4 masterizado. Usa motion design com personagem ilustrado vivendo a história, narração gerada pelo próprio Claude no ElevenLabs (via navegador do app ou API), legendas palavra a palavra, efeitos sonoros e trilha original, render no Remotion e master em -14 LUFS. Use sempre que o usuário pedir um vídeo, reels, tiktok, short, "vídeo animado", "roteiro + vídeo", explainer ou conteúdo vertical sobre qualquer tema, mesmo sem citar Remotion ou ElevenLabs. Use também para refazer, ajustar cenas ou re-renderizar um vídeo feito com ela.
 ---
 
 # ReelForge: vídeos verticais animados (Remotion + ElevenLabs)
@@ -8,6 +8,12 @@ description: Forja vídeos verticais animados de ~60 s (Reels, TikTok, Shorts; 1
 O projeto-modelo completo está em `template/`, ao lado deste arquivo. Ele traz o código, os scripts, os efeitos sonoros e dois vídeos de exemplo. Comece sempre por ele e não reescreva do zero: o alinhamento de áudio, a masterização e o rig do personagem levaram muitas iterações para acertar.
 
 ## Princípios
+
+- **Qualquer nicho.** A skill serve para Reels de qualquer tema. Os dois exemplos do template (golpe do consórcio, auxílio-doença) são só exemplos de código. Não puxe o vídeo para o jurídico, nem para a paleta navy+dourado, a balança ou "conheça seus direitos", a não ser que o tema seja esse. Para cada vídeo, adapte ao nicho:
+  - **paleta:** troque os valores de `COLORS` em `brand.ts`. Exemplos: finanças em verde/grafite, saúde em azul-claro, comida em laranja/creme, tech em roxo/ciano;
+  - **cenário:** reaproveite `HomeBackdrop`, `WorkplaceBackdrop`, `OfficeBackdrop` ou `GraphicBackdrop`, ou desenhe um novo no mesmo estilo flat (cozinha, academia, sala de aula…);
+  - **figurino e props do personagem:** cores de `LOOKS` e acessórios como capacete, termômetro e celular;
+  - **chamada final:** `BRAND.cta`, que pode ser "SIGA PARA MAIS", "SALVE ESTE VÍDEO" etc.
 
 - **Estilo:** motion design, com um personagem ilustrado ("ana" ou "joao") vivendo a situação e narração em off. Não use avatar falante: já foi testado e ficou artificial.
 - **Narração:** o Claude gera sozinho, sem pedir ao usuário.
@@ -39,15 +45,15 @@ cp .env.example .env
 
 ## 2. Roteiro
 
-1. Escreva 6 cenas:
-   - gancho (uma pergunta ou uma dor);
-   - o que é;
-   - como funciona / quem;
-   - o detalhe que surpreende;
-   - o que fazer;
-   - encerramento com CTA "compartilhe".
+1. Escreva 6 cenas no arco gancho → contexto → desenvolvimento → virada → solução → CTA. A estrutura se adapta ao formato:
+   - **explicativo:** o que é → como funciona → detalhe que surpreende → o que fazer;
+   - **lista:** "3 erros…", um item por cena;
+   - **história:** personagem vive o problema → descobre → resolve;
+   - **antes e depois / mito vs verdade.**
+
+   O gancho dos primeiros 2 s é uma pergunta, uma dor ou uma promessa concreta. O CTA final é seguir, salvar ou compartilhar.
 2. Use cerca de 140–155 palavras no total, o que dá ~63 s de fala; o import acelera ×1,05 e fecha em ~60 s.
-3. Se o vídeo afirma fatos (números, regras, prazos), confira na fonte primária antes de animar, com um subagente web-fetch se precisar. Mostre a fonte em letra pequena no cartão (prop `source`).
+3. Se o vídeo afirma fatos (números, regras, prazos, dados de saúde ou dinheiro), confira na fonte primária antes de animar, com um subagente web-fetch se precisar. Mostre a fonte em letra pequena no cartão (prop `source`).
 4. Crie `src/videos/<slug>/` copiando `src/videos/auxilio-doenca/`. Edite `script.json`: `slug`, `title` e `scenes[].id/label/narration`. Os ids das cenas precisam bater com os componentes.
 5. Salve um `ROTEIRO-<slug>.md` com o texto e as fontes. Ele também é um entregável.
 

@@ -4,7 +4,7 @@ import { ease, enter, SPRINGS } from "../animations/motion";
 import { COLORS, DISCLAIMER, BRAND } from "../config/brand";
 import { FONTS } from "../config/fonts";
 
-/** Balança da justiça (marca do escritório), em linha dourada. */
+/** Balança (usada no exemplo de conteúdo jurídico), em linha. */
 export const ScalesMark: React.FC<{ size?: number; color?: string; draw?: number }> = ({ size = 120, color = COLORS.gold, draw = 1 }) => {
   const len = 900;
   return (
@@ -115,7 +115,20 @@ export const LowerThird: React.FC<{ at: number; outAt: number; top?: number }> =
   );
 };
 
-/** Cartão elegante para citações (lei, dado, fonte). */
+/** Selo genérico da marca: botão de play num círculo, desenhado em linha. */
+export const BrandMark: React.FC<{ size?: number; color?: string; draw?: number }> = ({ size = 120, color = COLORS.gold, draw = 1 }) => {
+  const len = 600;
+  return (
+    <svg width={size} height={size} viewBox="0 0 120 120" fill="none" stroke={color} strokeWidth={3.6} strokeLinecap="round" strokeLinejoin="round">
+      <g strokeDasharray={len} strokeDashoffset={len * (1 - draw)}>
+        <circle cx="60" cy="60" r="48" />
+        <path d="M50 40 L82 60 L50 80 Z" />
+      </g>
+    </svg>
+  );
+};
+
+/** Cartão elegante para citações (dado, regra, fonte). Ícones: book, check, alert, scales. */
 export const LawCard: React.FC<{
   at: number;
   outAt?: number;
@@ -125,7 +138,7 @@ export const LawCard: React.FC<{
   source: string;
   tone?: "gold" | "red" | "green";
   top: number;
-  icon?: "check" | "alert" | "book";
+  icon?: "check" | "alert" | "book" | "scales";
 }> = ({ at, outAt, kicker, title, body, source, tone = "gold", top, icon = "book" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -159,8 +172,10 @@ export const LawCard: React.FC<{
             <svg width="32" height="32" viewBox="0 0 24 24"><path d="M5 12.5 L10 17 L19 7" stroke={c} strokeWidth="3" fill="none" strokeLinecap="round" /></svg>
           ) : icon === "alert" ? (
             <svg width="32" height="32" viewBox="0 0 24 24"><path d="M12 3 L22 20 H2 Z" stroke={c} strokeWidth="2.4" fill="none" strokeLinejoin="round" /><path d="M12 9 V14" stroke={c} strokeWidth="2.6" strokeLinecap="round" /><circle cx="12" cy="17" r="1.4" fill={c} /></svg>
-          ) : (
+          ) : icon === "scales" ? (
             <ScalesMark size={40} color={c} />
+          ) : (
+            <svg width="32" height="32" viewBox="0 0 24 24"><path d="M4 5 Q8 3 12 5.5 Q16 3 20 5 V19 Q16 17 12 19.5 Q8 17 4 19 Z" stroke={c} strokeWidth="2.2" fill="none" strokeLinejoin="round" /><path d="M12 5.5 V19.5" stroke={c} strokeWidth="2.2" /></svg>
           )}
         </div>
         <div style={{ fontFamily: FONTS.body, fontWeight: 800, fontSize: 26, letterSpacing: 3, color: c, textTransform: "uppercase" }}>{kicker}</div>
@@ -195,7 +210,7 @@ export const AlertPulse: React.FC<{ at: number; duration?: number }> = ({ at, du
   return <AbsoluteFill style={{ boxShadow: `inset 0 0 220px 40px rgba(229,57,53,${0.75 * o})`, pointerEvents: "none" }} />;
 };
 
-/** Título final dourado (ex.: CONHEÇA SEUS DIREITOS). */
+/** Título final dourado (ex.: SIGA PARA MAIS). */
 export const GoldTitle: React.FC<{ at: number; lines: string[]; top: number; size?: number }> = ({ at, lines, top, size = 104 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -230,7 +245,7 @@ export const GoldTitle: React.FC<{ at: number; lines: string[]; top: number; siz
   );
 };
 
-/** Anzol que desce, "fisga" um alvo e puxa para cima (metáfora do golpe). */
+/** Anzol que desce, "fisga" um alvo e puxa para cima (metáfora de isca, armadilha, golpe). */
 export const FishingHook: React.FC<{ x: number; y: number; at: number; pullAt: number }> = ({ x, y, at, pullAt }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -322,14 +337,14 @@ export const FallingBox: React.FC<{ x: number; y: number; at: number }> = ({ x, 
   );
 };
 
-/** Cartão final padrão: balança, título, identificação do criador e aviso. */
-export const EndCard: React.FC<{ progress: number; drawFrom: number; title?: string }> = ({ progress, drawFrom, title = "CONHEÇA SEUS DIREITOS" }) => {
+/** Cartão final padrão: selo, chamada (BRAND.cta), assinatura do criador e aviso. */
+export const EndCard: React.FC<{ progress: number; drawFrom: number; title?: string; mark?: "brand" | "scales" }> = ({ progress, drawFrom, title = BRAND.cta, mark = "brand" }) => {
   const frame = useCurrentFrame();
   if (progress <= 0) return null;
   return (
     <AbsoluteFill style={{ background: `radial-gradient(90% 60% at 50% 45%, rgba(28,46,82,${0.96 * progress}), rgba(5,10,20,${progress}))`, alignItems: "center", justifyContent: "center" }}>
       <div style={{ opacity: progress, transform: `translateY(${(1 - progress) * 40}px)`, display: "flex", flexDirection: "column", alignItems: "center" }}>
-        <ScalesMark size={170} draw={ease(frame, [drawFrom, drawFrom + 30], [0, 1])} />
+        {mark === "scales" ? <ScalesMark size={170} draw={ease(frame, [drawFrom, drawFrom + 30], [0, 1])} /> : <BrandMark size={170} draw={ease(frame, [drawFrom, drawFrom + 30], [0, 1])} />}
         <div style={{ fontFamily: FONTS.display, fontWeight: 900, fontSize: 70, color: COLORS.gold, marginTop: 30, letterSpacing: 1, textAlign: "center" }}>{title}</div>
         <div style={{ width: 380, height: 2, background: COLORS.gold, opacity: 0.6, margin: "28px 0" }} />
         <div style={{ fontFamily: FONTS.display, fontWeight: 800, fontSize: 46, color: COLORS.white }}>{BRAND.name}</div>

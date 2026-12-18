@@ -1,5 +1,5 @@
 /**
- * Infográficos animados reutilizáveis (direito previdenciário e afins).
+ * Infográficos animados reutilizáveis (nasceram no exemplo do INSS; adapte textos e props para qualquer tema).
  * Todos recebem frames relativos à cena (`at`, etc.).
  */
 import React from "react";

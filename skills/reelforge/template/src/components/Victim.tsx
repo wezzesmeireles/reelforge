@@ -1,5 +1,5 @@
 /**
- * Personagem da história (a pessoa que cai no golpe), em ilustração flat.
+ * Personagem da história (quem vive a situação do vídeo), em ilustração flat.
  * Rig: braços com cinemática inversa (2 ossos), expressões numéricas
  * interpoladas por molas, piscadas, respiração, celular com tela dinâmica.
  * Narração é em off: a personagem atua, não fala.

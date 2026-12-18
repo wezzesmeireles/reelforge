@@ -10,7 +10,7 @@
  *   public/assets/audio/narracao.wav        (48 kHz, mono, 16-bit)
  *   public/assets/audio/<cena>.wav
  *   src/config/timeline.json                (cenas + palavras com tempo)
- *   output/golpe-do-consorcio.srt
+ *   output/<slug>.srt
  */
 import fs from "node:fs";
 import path from "node:path";

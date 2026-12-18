@@ -1,7 +1,7 @@
 /**
  * Legendas dinâmicas sincronizadas com os timestamps reais da narração.
  * - palavra por palavra, máx. 2 linhas, dentro da área segura do Reels
- * - destaque de termos-chave (vermelho = alerta, dourado = direitos/provas)
+ * - destaque de termos-chave (vermelho = alerta, dourado = conceito-chave)
  */
 import React from "react";
 import { AbsoluteFill, spring, useCurrentFrame, useVideoConfig } from "remotion";

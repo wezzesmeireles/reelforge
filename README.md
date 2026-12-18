@@ -9,10 +9,10 @@
 [![ElevenLabs](https://img.shields.io/badge/ElevenLabs-voz-1C2E52?style=for-the-badge&logoColor=white)](https://elevenlabs.io)
 [![License: MIT](https://img.shields.io/badge/licença-MIT-E6CFA0?style=for-the-badge)](LICENSE)
 
-**Peça ao Claude um vídeo vertical. Receba o MP4 pronto para postar.**<br/>
+**Peça ao Claude um Reels sobre qualquer assunto. Receba o MP4 pronto para postar.**<br/>
 Roteiro, narração, personagem animado, legendas palavra a palavra, efeitos sonoros, trilha original e áudio masterizado.
 
-[Instalar](#-instalação) · [Como usar](#-como-usar) · [O que sai](#-o-que-você-recebe) · [Como funciona](#%EF%B8%8F-como-funciona) · [FAQ](#-faq)
+[Nichos](#-para-qualquer-nicho) · [Instalar](#-instalação) · [Como usar](#-como-usar) · [O que sai](#-o-que-você-recebe) · [Como funciona](#%EF%B8%8F-como-funciona) · [FAQ](#-faq)
 
 </div>
 
@@ -31,6 +31,26 @@ Roteiro, narração, personagem animado, legendas palavra a palavra, efeitos son
 </div>
 
 > Cada animação é ancorada numa **palavra da narração**. Quando o narrador diz "acidente", a caixa cai naquele exato frame.
+>
+> <sub>Estes demos são de um canal de conteúdo jurídico, o primeiro a usar o ReelForge. A skill serve para **qualquer nicho**: veja abaixo.</sub>
+
+---
+
+## 🌎 Para qualquer nicho
+
+O ReelForge adapta paleta, cenário, personagem e chamada final ao tema de cada vídeo:
+
+| Nicho | Exemplo de pedido |
+|---|---|
+| 💰 **Finanças** | *"reels mostrando como os juros do cartão viram uma bola de neve"* |
+| 🩺 **Saúde e bem-estar** | *"3 hábitos que estragam seu sono, com o personagem virando na cama"* |
+| 🍳 **Gastronomia** | *"o erro que deixa o arroz empapado, em 45 segundos"* |
+| 💻 **Tecnologia** | *"explica o que é IA generativa pra quem nunca usou"* |
+| 📈 **Marketing e negócios** | *"por que seu Instagram não cresce: 3 motivos"* |
+| 🎓 **Educação** | *"como funciona a fotossíntese, estilo animação"* |
+| 🧠 **Curiosidades** | *"por que o céu é azul? com o personagem olhando pra cima"* |
+| ⚖️ **Direito** | *"o que fazer se a companhia aérea perder sua mala"* |
+| 🛍️ **Produto / loja** | *"vídeo apresentando meu curso de confeitaria"* |
 
 ---
 
@@ -90,7 +110,7 @@ Para renderizar, o app precisa de acesso a um computador com Node.js, ou seja, o
 Depois de instalar, abra o Claude Code numa pasta vazia e peça em linguagem natural:
 
 ```text
-cria um reels animado sobre como funciona o seguro-desemprego
+cria um reels animado com 5 dicas pra economizar no mercado
 ```
 
 ```text
@@ -103,7 +123,7 @@ na cena 3, faz o personagem tropeçar quando ele fala "cuidado"
 
 O Claude então:
 
-1. 📝 **Escreve o roteiro** em 6 cenas (~150 palavras ≈ 60 s) e confere os fatos.
+1. 📝 **Escreve o roteiro** em 6 cenas (~150 palavras ≈ 60 s): explicativo, lista, história ou mito vs verdade. Também confere os fatos.
 2. 🎙️ **Gera a narração** no ElevenLabs, sozinho, pelo navegador do app ou pela API.
 3. ⏱️ **Alinha cada palavra** do áudio: legendas e animações ficam no frame certo.
 4. 🎨 **Anima as cenas**: personagem com expressões e gestos, infográficos, b-roll, transições.
@@ -203,7 +223,7 @@ O Chrome headless e o FFmpeg já vêm com o Remotion e são baixados no `npm ci`
 <br/>Sim. É só pedir ao Claude, ou editar direto:
 
 - **Voz:** em `references/elevenlabs.md`.
-- **Cores e assinatura** (nome, @perfil, slogan): em `src/config/brand.ts`.
+- **Cores, assinatura e chamada final** (nome, @perfil, slogan, "SIGA PARA MAIS"): em `src/config/brand.ts`. A paleta muda por nicho.
 - **Visual do personagem:** em `src/components/Victim.tsx`.
 </details>
 

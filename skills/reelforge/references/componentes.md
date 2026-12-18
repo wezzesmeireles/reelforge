@@ -58,15 +58,16 @@ Use `faceY` ≈ 1090–1235 e `width` ≈ 560–860. Mantenha o rosto acima das 
 
 - `AlertTitle at top line1 line2 pill tone="alert|gold" size2`: título de impacto.
 - `GoldTitle at lines top size`
-- `Stamp at text x y rotate color`: carimbo ("PEDIDO NEGADO", "GOLPE").
-- `LawCard`: cartão de citação (lei, dado, fonte).
+- `Stamp at text x y rotate color`: carimbo ("ERRADO", "MITO", "APROVADO").
+- `BrandMark`: selo genérico (play num círculo), usado no `EndCard`.
+- `LawCard kicker title body source icon`: cartão de destaque/citação (dado, regra, fonte). `icon` é `book`, `check`, `alert` ou `scales`.
 - `LowerThird at outAt top`: nome, @perfil e slogan a partir de `BRAND`.
 - `LightSweep at`: transição entre cenas, já aplicada no `Video.tsx`.
 - `AlertPulse at duration`: flash vermelho.
-- `FishingHook` + `NotifBubble (pullAt, turnRedAt)`: metáfora de isca/golpe.
+- `FishingHook` + `NotifBubble (pullAt, turnRedAt)`: metáfora de isca, armadilha ou golpe.
 - `FallingBox x y at`: acidente de trabalho.
-- `EndCard progress drawFrom title`: cartão final com selo, assinatura (`BRAND`) e aviso.
-- `ScalesMark`: logo da balança.
+- `EndCard progress drawFrom title? mark?`: cartão final com selo, chamada (`BRAND.cta` por padrão), assinatura (`BRAND`) e aviso. `mark="scales"` só para tema jurídico.
+- `ScalesMark`: balança, só para tema jurídico.
 
 ## B-roll: `BRoll.tsx`
 
@@ -96,6 +97,8 @@ Use `faceY` ≈ 1090–1235 e `width` ≈ 560–860. Mantenha o rosto acima das 
   - A licença é Pixabay; ver `CREDITS.md`.
 
 ## Exemplos completos
+
+Os dois exemplos são de conteúdo jurídico só porque foram os primeiros vídeos feitos. A técnica (personagem + evento visual na palavra + infográfico + legenda) vale para qualquer nicho.
 
 - `src/videos/golpe-do-consorcio/`: Ana, golpe, anzol, Pix, contrato, checklist.
 - `src/videos/auxilio-doenca/`: João no trabalho, tontura + caixa caindo, infográficos do INSS, `Joao.tsx` (reação reutilizável).

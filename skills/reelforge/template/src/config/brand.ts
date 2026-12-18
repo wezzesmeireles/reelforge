@@ -7,9 +7,16 @@ export const VIDEO = { width: 1080, height: 1920, fps: 30 } as const;
 export const BRAND = {
   name: "[SEU NOME]",
   handle: "@[seu_perfil]",
-  tagline: "[sua área ou slogan]",
+  tagline: "[seu nicho ou slogan]",
+  /** chamada do cartão final */
+  cta: "SIGA PARA MAIS",
 };
 
+/**
+ * Paleta. Os nomes vêm do primeiro tema (navy + dourado), mas os VALORES são livres:
+ * troque para combinar com o nicho (ex.: finanças = verde/grafite, saúde = azul-claro/branco,
+ * gastronomia = laranja/creme, tech = roxo/ciano). Todos os componentes leem daqui.
+ */
 export const COLORS = {
   navy: "#0B1426",
   navyMid: "#12203A",

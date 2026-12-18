@@ -104,7 +104,7 @@ export const S06Negado: React.FC = () => {
           <Icon name="share" size={44} /> Compartilhe com quem precisa
         </div>
       ) : null}
-      <EndCard progress={ease(frame, [endAt, endAt + 14], [0, 1])} drawFrom={endAt} />
+      <EndCard progress={ease(frame, [endAt, endAt + 14], [0, 1])} drawFrom={endAt} title="CONHEÇA SEUS DIREITOS" mark="scales" />
     </AbsoluteFill>
   );
 };
