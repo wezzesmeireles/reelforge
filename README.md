@@ -23,9 +23,9 @@ Roteiro, narração, personagem animado, legendas palavra a palavra, efeitos son
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="docs/demo-auxilio.gif" width="240" alt="Personagem passando mal e sofrendo acidente no trabalho"/><br/><sub><b>Gancho com ação</b><br/>o personagem vive a história</sub></td>
-    <td align="center"><img src="docs/demo-golpe.gif" width="240" alt="Personagem recebendo notificação de golpe"/><br/><sub><b>Metáforas visuais</b><br/>anzol, carimbo, alertas</sub></td>
-    <td align="center"><img src="docs/demo-infografico.gif" width="240" alt="Infográfico animado com legendas"/><br/><sub><b>Infográficos + legendas</b><br/>sincronizados à fala</sub></td>
+    <td align="center"><img src="docs/demo-auxilio.gif" width="220" alt="Personagem passando mal e sofrendo acidente no trabalho"/><br/><sub><b>Gancho com ação</b><br/>o personagem vive a história</sub></td>
+    <td align="center"><img src="docs/demo-golpe.gif" width="220" alt="Personagem recebendo notificação de golpe"/><br/><sub><b>Metáforas visuais</b><br/>anzol, carimbo, alertas</sub></td>
+    <td align="center"><img src="docs/demo-infografico.gif" width="220" alt="Infográfico animado com legendas"/><br/><sub><b>Infográficos + legendas</b><br/>sincronizados à fala</sub></td>
   </tr>
 </table>
 </div>
@@ -51,25 +51,17 @@ Para atualizar depois: `/plugin marketplace update reelforge`.
 
 ### 2. Um comando no terminal
 
-<table>
-<tr><th>🪟 Windows (PowerShell)</th><th>🍎 macOS · 🐧 Linux</th></tr>
-<tr>
-<td>
+**🪟 Windows** (PowerShell)
 
 ```powershell
 irm https://raw.githubusercontent.com/wezzesmeireles/reelforge/main/install.ps1 | iex
 ```
 
-</td>
-<td>
+**🍎 macOS · 🐧 Linux** (terminal)
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/wezzesmeireles/reelforge/main/install.sh | sh
 ```
-
-</td>
-</tr>
-</table>
 
 O instalador copia a skill para `~/.claude/skills/reelforge`. Se já existir uma versão, ela vai para um backup.
 
