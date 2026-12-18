@@ -1,6 +1,6 @@
 ---
 name: reelforge
-description: Forja Reels/TikTok/Shorts animados de ~60 s (1080×1920, PT-BR) sobre QUALQUER nicho — finanças, saúde, tecnologia, receitas, curiosidades, marketing, educação, direito, produtos do roteiro ao MP4 masterizado. Usa motion design com personagem ilustrado vivendo a história, narração gerada pelo próprio Claude no ElevenLabs (via navegador do app ou API), legendas palavra a palavra, efeitos sonoros e trilha original, render no Remotion e master em -14 LUFS. Use sempre que o usuário pedir um vídeo, reels, tiktok, short, "vídeo animado", "roteiro + vídeo", explainer ou conteúdo vertical sobre qualquer tema, mesmo sem citar Remotion ou ElevenLabs. Use também para refazer, ajustar cenas ou re-renderizar um vídeo feito com ela.
+description: Forja Reels/TikTok/Shorts animados de ~60 s (1080×1920, PT-BR) sobre QUALQUER nicho — finanças, saúde, tecnologia, receitas, curiosidades, marketing, educação, direito, produtos — do roteiro ao MP4 masterizado. Usa motion design com personagem ilustrado vivendo a história, narração gerada pelo próprio Claude no ElevenLabs (via navegador do app ou API), legendas palavra a palavra, efeitos sonoros e trilha original, render no Remotion e master em -14 LUFS. Use sempre que o usuário pedir um vídeo, reels, tiktok, short, "vídeo animado", "roteiro + vídeo", explainer ou conteúdo vertical sobre qualquer tema, mesmo sem citar Remotion ou ElevenLabs. Use também para refazer, ajustar cenas ou re-renderizar um vídeo feito com ela.
 ---
 
 # ReelForge: vídeos verticais animados (Remotion + ElevenLabs)
