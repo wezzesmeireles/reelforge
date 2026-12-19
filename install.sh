@@ -16,8 +16,15 @@ if [ -d "$DEST" ]; then
   mv "$DEST" "$BAK"
   printf '  \033[90m- versão anterior guardada em %s\033[0m\n' "$BAK"
 fi
-mkdir -p "$(dirname "$DEST")"
+SKILLS="$(dirname "$DEST")"
+mkdir -p "$SKILLS"
 cp -R "$SRC/skills/reelforge" "$DEST"
+# skill do comando /reelforge-atualizar
+rm -rf "$SKILLS/reelforge-atualizar"
+cp -R "$SRC/skills/reelforge-atualizar" "$SKILLS/reelforge-atualizar"
+# mantém só o backup mais recente
+ls -1d "$SKILLS"/reelforge.bak-* 2>/dev/null | sort -r | tail -n +2 | while read -r old; do rm -rf "$old"; done
 
-printf '  \033[32mOK\033[0m  skill instalada em %s\n\n' "$DEST"
+printf '  \033[32mOK\033[0m  ReelForge %s instalada em %s\n' "$(tr -d '[:space:]' < "$DEST/VERSION")" "$DEST"
+printf '      \033[90mpara atualizar depois: /reelforge-atualizar no Claude Code\033[0m\n\n'
 printf '  Abra o Claude Code e peça:  \033[36m"cria um reels animado sobre <seu tema>"\033[0m\n\n'

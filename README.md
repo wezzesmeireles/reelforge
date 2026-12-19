@@ -116,7 +116,7 @@ irm https://raw.githubusercontent.com/wezzesmeireles/reelforge/main/install.ps1 
 curl -fsSL https://raw.githubusercontent.com/wezzesmeireles/reelforge/main/install.sh | sh
 ```
 
-O instalador copia a skill para `~/.claude/skills/reelforge`. Se já existir uma versão, ela vai para um backup.
+O instalador copia a skill para `~/.claude/skills/reelforge`, junto com o comando `/reelforge-atualizar`. Se já existir uma versão, ela vai para um backup.
 
 ### 3. Manual
 
@@ -135,6 +135,38 @@ Baixe o `reelforge.skill` na página de [**Releases**](https://github.com/wezzes
 Para renderizar, o app precisa de acesso a um computador com Node.js, ou seja, o modo Code do app desktop.
 
 </details>
+
+---
+
+## 🔄 Como atualizar
+
+Escolha o jeito que combina com a forma como você instalou. Em todos, a versão nova vale a partir da **próxima sessão** do Claude Code.
+
+| Você instalou… | Para atualizar |
+|---|---|
+| **Pelo instalador ou manual** | dentro do Claude Code, digite **`/reelforge-atualizar`**, ou peça *"atualiza a ReelForge"* |
+| **Pelo plugin** | `/plugin marketplace update reelforge` |
+
+Prefere o terminal? Um comando só:
+
+**🪟 Windows** (PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/wezzesmeireles/reelforge/main/update.ps1 | iex
+```
+
+**🍎 macOS · 🐧 Linux** (terminal)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/wezzesmeireles/reelforge/main/update.sh | sh
+```
+
+O atualizador:
+- compara a sua versão (arquivo `VERSION` da skill) com a última release do GitHub;
+- **só baixa se houver novidade**, e mostra o que mudou;
+- guarda a versão anterior num backup (fica só o mais recente).
+
+Para reinstalar mesmo assim, defina `REELFORGE_FORCE=1` antes do comando (no PowerShell: `$env:REELFORGE_FORCE = "1"`).
 
 ---
 
@@ -224,7 +256,9 @@ reelforge/
 │   ├── SKILL.md             # o "cérebro": o passo a passo que o Claude segue
 │   ├── references/          # componentes, ElevenLabs, problemas conhecidos
 │   └── template/            # projeto Remotion completo: 4 vídeos de exemplo (2D e 3D) e kit 3D
-├── install.ps1 / install.sh
+├── skills/reelforge-atualizar/   # o comando /reelforge-atualizar
+├── install.ps1 / install.sh      # instalar
+├── update.ps1 / update.sh        # atualizar (só baixa se houver versão nova)
 └── docs/                    # banner e demos
 ```
 

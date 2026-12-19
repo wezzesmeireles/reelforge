@@ -16,16 +16,25 @@ Invoke-WebRequest -UseBasicParsing "https://github.com/$repo/archive/refs/heads/
 Expand-Archive -Path $zip -DestinationPath $tmp -Force
 $src = Get-ChildItem $tmp -Directory | Select-Object -First 1
 
+$skills = Split-Path $dest
 if (Test-Path $dest) {
   $backup = "$dest.bak-" + (Get-Date -Format "yyyyMMddHHmmss")
   Move-Item $dest $backup
   Write-Host "  - versao anterior guardada em $backup" -ForegroundColor DarkGray
 }
-New-Item -ItemType Directory -Force (Split-Path $dest) | Out-Null
+New-Item -ItemType Directory -Force $skills | Out-Null
 Copy-Item -Recurse (Join-Path $src.FullName "skills\reelforge") $dest
+# skill do comando /reelforge-atualizar
+$upd = Join-Path $skills "reelforge-atualizar"
+if (Test-Path $upd) { Remove-Item -Recurse -Force $upd }
+Copy-Item -Recurse (Join-Path $src.FullName "skills\reelforge-atualizar") $upd
+# mantem so o backup mais recente
+Get-ChildItem $skills -Directory -Filter "reelforge.bak-*" | Sort-Object Name -Descending | Select-Object -Skip 1 | Remove-Item -Recurse -Force
 Remove-Item -Recurse -Force $tmp, $zip
 
-Write-Host "  OK  skill instalada em $dest" -ForegroundColor Green
+$ver = (Get-Content (Join-Path $dest "VERSION") -Raw).Trim()
+Write-Host "  OK  ReelForge $ver instalada em $dest" -ForegroundColor Green
+Write-Host "      para atualizar depois: /reelforge-atualizar no Claude Code" -ForegroundColor DarkGray
 Write-Host ""
 Write-Host "  Abra o Claude Code e peca:  " -NoNewline
 Write-Host '"cria um reels animado sobre <seu tema>"' -ForegroundColor Cyan

@@ -26,6 +26,15 @@ O projeto-modelo completo está em `template/`, ao lado deste arquivo. Ele traz 
 - **Especificações:** 1080×1920, 30 fps, H.264 yuv420p, AAC 48 kHz, ~60 s, -14 LUFS integrado, true peak ≤ -1 dBTP.
 - **Entregáveis** em `output/`: `<slug>.mp4`, `<slug>-narracao.wav`, `<slug>.srt`, `<slug>-thumbnail.png`.
 
+## Versão e atualização
+
+A versão instalada está em `VERSION`, ao lado deste arquivo. Se o usuário pedir para atualizar a ReelForge, ou se algo que ele pede não existir nesta versão, use a skill `reelforge-atualizar` (comando `/reelforge-atualizar`). Ela roda o atualizador:
+- Windows: `irm https://raw.githubusercontent.com/wezzesmeireles/reelforge/main/update.ps1 | iex`
+- macOS/Linux: `curl -fsSL https://raw.githubusercontent.com/wezzesmeireles/reelforge/main/update.sh | sh`
+- Instalação por plugin: `/plugin marketplace update reelforge`.
+
+A versão nova vale a partir da próxima sessão.
+
 ## 1. Preparar o projeto
 
 Se não houver projeto aberto, copie `template/` para a pasta de trabalho. Se já houver (pasta com `src/videos/`), reaproveite-o.
