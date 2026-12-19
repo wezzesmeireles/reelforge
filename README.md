@@ -54,6 +54,24 @@ O ReelForge adapta paleta, cenário, personagem e chamada final ao tema de cada 
 
 ---
 
+## 🧊 Agora também em 3D
+
+Peça *"faz em 3D"*. O ReelForge monta a cena com objetos 3D reais, câmera de cinema que viaja entre as etapas, reflexos e sombras, tudo em código (Three.js), sem modelos de terceiros.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="docs/demo-3d-golpe.gif" width="220" alt="Carta de crédito 3D virando GOLPE"/><br/><sub><b>Virada no gancho</b><br/>a carta "garantida" vira GOLPE</sub></td>
+    <td align="center"><img src="docs/demo-3d-sorteio.gif" width="220" alt="Globo de sorteio 3D com cartão da lei"/><br/><sub><b>Explicação com objeto real</b><br/>globo do sorteio + cartão da lei</sub></td>
+    <td align="center"><img src="docs/demo-3d-banco.gif" width="220" alt="Prédio do Banco Central em 3D"/><br/><sub><b>Câmera que viaja</b><br/>prédio sobe, selo de autorizada</sub></td>
+  </tr>
+</table>
+</div>
+
+Kit 3D pronto: moedas, carta de crédito, celular, contrato com assinatura animada, globo de sorteio, martelo de leilão, calendário, outdoor, escudo, prédio, documentos, balança e balão de comentário.
+
+---
+
 ## ⚡ Instalação
 
 Escolha **um** dos caminhos abaixo. Todos instalam a mesma skill.
@@ -68,6 +86,21 @@ Dentro do Claude Code, digite:
 ```
 
 Para atualizar depois: `/plugin marketplace update reelforge`.
+
+<details>
+<summary><b>🪐 Complemento opcional: vídeos de espaço e ciência (espaco-em-codigo)</b></summary>
+
+<br/>
+
+O mesmo marketplace também oferece o plugin [**espaco-em-codigo**](https://github.com/paullabs/espaco-em-codigo), um estúdio 3D de planetas, estrelas, marés e explosões:
+
+```text
+/plugin install espaco-em-codigo@reelforge
+```
+
+> ⚠️ Ele é um projeto **separado, com licença própria**: todo vídeo publicado com ele precisa levar a marca d’água do canal do autor, e não pode ser vendido como produto. Leia a [licença](https://github.com/paullabs/espaco-em-codigo/blob/main/LICENSE) antes de usar. O ReelForge só aponta para o repositório dele; nenhum código dele está aqui.
+
+</details>
 
 ### 2. Um comando no terminal
 
@@ -174,7 +207,8 @@ flowchart LR
 | **Overlays** | título de alerta, carimbo, cartão de citação, lower third, anzol + notificação, caixa caindo, cartão final |
 | **B-roll** | conversa de WhatsApp, Pix, calendário, contrato, checklist |
 | **Infográficos** | troca de nome, contador de dias, requisitos, linha do tempo de pagamento, atestado, pedido online, escolha de caminhos |
-| **Som** | 19 efeitos (whoosh, impacto, glitch, pop, sparkle…) + ducking automático da trilha |
+| **3D** | palco com reflexos e sombras, câmera com keyframes e tranco; 15 objetos prontos e texto em textura |
+| **Som** | 19 efeitos Pixabay + 19 efeitos **sintetizados em código** (moeda, caixa registradora, carimbo, braam, batimento, relógio, impacto 3D…) + ducking automático da trilha |
 
 </details>
 
@@ -189,7 +223,7 @@ reelforge/
 ├── skills/reelforge/
 │   ├── SKILL.md             # o "cérebro": o passo a passo que o Claude segue
 │   ├── references/          # componentes, ElevenLabs, problemas conhecidos
-│   └── template/            # projeto Remotion completo, com 2 vídeos de exemplo
+│   └── template/            # projeto Remotion completo: 4 vídeos de exemplo (2D e 3D) e kit 3D
 ├── install.ps1 / install.sh
 └── docs/                    # banner e demos
 ```
@@ -207,7 +241,7 @@ reelforge/
 | **ElevenLabs** | conta gratuita (o Claude usa pelo navegador do app) **ou** chave de API no `.env` |
 | **Transcrição** *(só no fluxo pelo navegador)* | CLI do VoiceStudio (faster-whisper local). Pelo fluxo da API não é preciso, porque os tempos já vêm do ElevenLabs |
 
-O Chrome headless e o FFmpeg já vêm com o Remotion e são baixados no `npm ci`.
+O Chrome headless e o FFmpeg já vêm com o Remotion e são baixados no `npm ci`. Os vídeos 3D usam WebGL: com placa de vídeo, o render usa a GPU (ANGLE). Sem ela, use `REMOTION_GL=swangle` (mais lento).
 
 ---
 
@@ -223,7 +257,8 @@ O Chrome headless e o FFmpeg já vêm com o Remotion e são baixados no `npm ci`
 <br/>Sim. É só pedir ao Claude, ou editar direto:
 
 - **Voz:** em `references/elevenlabs.md`.
-- **Cores, assinatura e chamada final** (nome, @perfil, slogan, "SIGA PARA MAIS"): em `src/config/brand.ts`. A paleta muda por nicho.
+- **Assinatura e chamada final** (nome, @perfil, slogan, "SIGA PARA MAIS"): em `src/config/brand.ts`.
+- **Cores:** cada vídeo pode ter a sua paleta em `src/videos/<slug>/palette.ts`.
 - **Visual do personagem:** em `src/components/Victim.tsx`.
 </details>
 
@@ -248,7 +283,9 @@ O Chrome headless e o FFmpeg já vêm com o Remotion e são baixados no `npm ci`
 - [Remotion](https://www.remotion.dev): vídeo em React.
 - [ElevenLabs](https://elevenlabs.io): voz.
 - Efeitos sonoros: [Pixabay](https://pixabay.com/sound-effects/), sob a Pixabay Content License (veja `CREDITS.md`). Os efeitos não estão cobertos pela licença MIT.
-- Trilha musical: original, sintetizada pelo próprio projeto.
+- Efeitos `gen-*.wav` e trilha musical: originais, sintetizados pelo próprio projeto (MIT).
+- 3D: [Three.js](https://threejs.org) (MIT) via [@remotion/three](https://www.remotion.dev/docs/three).
+- Complemento opcional [espaco-em-codigo](https://github.com/paullabs/espaco-em-codigo): projeto de terceiros, com licença própria.
 
 <div align="center">
 <br/>

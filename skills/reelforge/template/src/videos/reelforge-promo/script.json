@@ -1,0 +1,38 @@
+{
+  "slug": "reelforge-promo",
+  "title": "ReelForge: Reels animados só pedindo",
+  "voice": { "provider": "elevenlabs", "voiceName": "Will – Slow, Confident and Distant" },
+  "gapAfterSceneSec": 0.35,
+  "scenes": [
+    {
+      "id": "s01-gancho",
+      "label": "Gancho",
+      "narration": "E se você pudesse criar um Reels inteiro, animado e narrado, só pedindo para uma inteligência artificial?"
+    },
+    {
+      "id": "s02-dor",
+      "label": "A dor",
+      "narration": "Roteiro, gravação, narração, legenda, edição. Fazer um vídeo desses leva horas. Às vezes, dias."
+    },
+    {
+      "id": "s03-solucao",
+      "label": "A solução",
+      "narration": "Conheça o ReelForge: uma skill gratuita para o Claude Code. Você diz o tema, e ele faz todo o resto."
+    },
+    {
+      "id": "s04-como-funciona",
+      "label": "Como funciona",
+      "narration": "Ele escreve o roteiro, gera a narração, anima um personagem, sincroniza as legendas palavra por palavra e ainda coloca efeitos sonoros e trilha original."
+    },
+    {
+      "id": "s05-resultado",
+      "label": "Resultado",
+      "narration": "No final, você recebe o vídeo pronto, em alta qualidade, no formato certinho para Reels, TikTok e Shorts. E serve para qualquer nicho."
+    },
+    {
+      "id": "s06-cta",
+      "label": "Revelação e CTA",
+      "narration": "E o melhor: este vídeo que você está vendo foi feito inteirinho com ele. Quer usar também? Comente REEL, que eu te mando o link."
+    }
+  ]
+}

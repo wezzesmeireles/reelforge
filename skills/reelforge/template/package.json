@@ -9,18 +9,22 @@
   },
   "private": true,
   "dependencies": {
+    "@react-three/fiber": "9.1.2",
     "@remotion/cli": "4.0.550",
     "@remotion/google-fonts": "4.0.550",
     "@remotion/media": "4.0.550",
     "@remotion/media-utils": "4.0.550",
+    "@remotion/three": "4.0.550",
     "@remotion/transitions": "4.0.550",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.550"
+    "remotion": "4.0.550",
+    "three": "0.171.0"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.550",
     "@types/react": "19.3.0",
+    "@types/three": "0.171.0",
     "@types/web": "0.0.166",
     "dotenv": "^18.0.10",
     "eslint": "10.15.0",
@@ -37,7 +41,8 @@
     "check": "tsc --noEmit",
     "preview": "tsx scripts/render.ts --preview",
     "render": "tsx scripts/render.ts",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "sfx": "tsx scripts/generate-sfx.ts"
   },
   "allowScripts": {
     "esbuild": false

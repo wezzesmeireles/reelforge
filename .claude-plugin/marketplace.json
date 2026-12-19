@@ -1,18 +1,43 @@
 {
   "name": "reelforge",
-  "owner": { "name": "wezzesmeireles" },
+  "owner": {
+    "name": "wezzesmeireles"
+  },
   "metadata": {
     "description": "ReelForge — skill do Claude Code que forja vídeos verticais animados (Reels, TikTok, Shorts) do roteiro ao MP4.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "reelforge",
       "source": "./",
-      "description": "Reels/TikTok/Shorts animados sobre qualquer nicho, com personagem, narração ElevenLabs, legendas palavra a palavra, SFX, trilha original e master -14 LUFS (Remotion).",
-      "version": "1.1.0",
+      "description": "Reels/TikTok/Shorts animados sobre qualquer nicho, em 2D (personagem) ou 3D (Three.js), com narração ElevenLabs, legendas palavra a palavra, SFX, trilha original e master -14 LUFS (Remotion).",
+      "version": "1.2.0",
       "category": "media",
-      "keywords": ["video", "remotion", "reels", "tiktok", "shorts", "elevenlabs", "motion-design"]
+      "keywords": [
+        "video",
+        "remotion",
+        "reels",
+        "tiktok",
+        "shorts",
+        "elevenlabs",
+        "motion-design"
+      ]
+    },
+    {
+      "name": "espaco-em-codigo",
+      "source": {
+        "source": "github",
+        "repo": "paullabs/espaco-em-codigo"
+      },
+      "description": "Complemento para vídeos de espaço e ciência em 3D (planetas, estrelas, marés, explosões). Projeto de terceiros com LICENÇA PRÓPRIA: todo vídeo publicado com ele leva a marca d’água do canal do autor. Veja https://github.com/paullabs/espaco-em-codigo/blob/main/LICENSE",
+      "category": "media",
+      "keywords": [
+        "space",
+        "science",
+        "threejs",
+        "shorts"
+      ]
     }
   ]
 }

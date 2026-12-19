@@ -96,9 +96,29 @@ Use `faceY` ≈ 1090–1235 e `width` ≈ 560–860. Mantenha o rosto acima das 
   - Arquivos em `public/assets/sfx/`: `whoosh`, `whoosh-short`, `whoosh-cinematic`, `impact-bass-1/2`, `glitch-1/2/3`, `pop`, `click`, `click-soft`, `ping`, `chime`, `sparkle`, `error`, `notification`, `riser`, `typing`, `key-press`.
   - A licença é Pixabay; ver `CREDITS.md`.
 
+## 3D: `src/components/three/Kit3D.tsx`
+
+| Peça | Uso |
+|---|---|
+| `Stage3D cam shake alarm accent floor` | canvas 3D transparente, luzes, reflexos (RoomEnvironment) e chão de sombra |
+| `Coin`, `CoinRain at count seed spread y0` | moedas; chuva determinística |
+| `Card3D front` | carta/cartão com frente dourada e verso "GOLPE" (gire 180° no eixo y) |
+| `Phone3D message from show` | celular com balão de mensagem |
+| `Paper3D title sign` | contrato; `sign` 0→1 desenha a assinatura |
+| `LotteryGlobe spin out` | globo de sorteio; `out` 0→1 solta a bola sorteada |
+| `Gavel strikeAt` | martelo que bate no frame indicado |
+| `Calendar3D label` | calendário (ex.: "?") |
+| `Billboard3D text sub cross` | anúncio; `cross` 0→1 cobre com X vermelho |
+| `Shield3D label`, `Bank3D label rise`, `CheckBadge`, `DocCard label color`, `Scales3D tilt`, `Bubble3D text` | lei, instituição, selo, documento, balança, comentário |
+| `useTextTexture(w,h,draw,deps)`, `useEnter(at)` | texto em textura; mola 0→1 |
+
+Peças 2D de apoio no exemplo 3D (`golpe-consorcio-3d/ui.tsx`): `Window` (troca títulos no mesmo lugar), `StepPill` (etapa numerada) e `QuestionCard` (pergunta final + "comenta aí").
+
 ## Exemplos completos
 
 Os dois exemplos são de conteúdo jurídico só porque foram os primeiros vídeos feitos. A técnica (personagem + evento visual na palavra + infográfico + legenda) vale para qualquer nicho.
 
 - `src/videos/golpe-do-consorcio/`: Ana, golpe, anzol, Pix, contrato, checklist.
+- `src/videos/reelforge-promo/`: paleta própria (`palette.ts`), prompt digitado, terminal, linha de produção, celular com mini-reels e CTA "comente REEL".
+- `src/videos/golpe-consorcio-3d/`: o mesmo tema do golpe, todo em 3D, com câmera viajando entre etapas.
 - `src/videos/auxilio-doenca/`: João no trabalho, tontura + caixa caindo, infográficos do INSS, `Joao.tsx` (reação reutilizável).

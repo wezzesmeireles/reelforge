@@ -15,6 +15,8 @@ Config.setPixelFormat("yuv420p");
 Config.setColorSpace("bt709");
 Config.setAudioCodec("aac");
 Config.setAudioBitrate("192k");
+// WebGL para cenas 3D (@remotion/three). "angle" usa a GPU; troque por "swangle" (software) se a GPU falhar.
+Config.setChromiumOpenGlRenderer((process.env.REMOTION_GL as "angle" | "swangle") || "angle");
 
 // Em Windows, caminhos de projeto muito longos impedem o Chrome de iniciar.
 if (process.env.REMOTION_BROWSER_EXECUTABLE) {

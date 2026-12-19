@@ -1,0 +1,652 @@
+{
+  "generatedWith": {
+    "provider": "elevenlabs (site)",
+    "source": "narracao-original.mp3",
+    "tempo": 1.05,
+    "alignment": "VoiceStudio faster-whisper (trechos) + energia do áudio (palavras)"
+  },
+  "sampleRate": 48000,
+  "durationSec": 47.448,
+  "scenes": [
+    {
+      "id": "s01-gancho",
+      "label": "Gancho",
+      "text": "Te prometeram crédito garantido em poucos dias, é só pagar uma entrada? Cuidado. Isso tem cara de golpe.",
+      "words": [
+        {
+          "text": "Te",
+          "start": 0.35,
+          "end": 0.57
+        },
+        {
+          "text": "prometeram",
+          "start": 0.584,
+          "end": 1.215
+        },
+        {
+          "text": "crédito",
+          "start": 1.255,
+          "end": 1.75
+        },
+        {
+          "text": "garantido",
+          "start": 1.781,
+          "end": 2.413
+        },
+        {
+          "text": "em",
+          "start": 2.453,
+          "end": 2.673
+        },
+        {
+          "text": "poucos",
+          "start": 2.687,
+          "end": 3.044
+        },
+        {
+          "text": "dias,",
+          "start": 3.066,
+          "end": 3.126
+        },
+        {
+          "text": "é",
+          "start": 3.136,
+          "end": 3.07
+        },
+        {
+          "text": "só",
+          "start": 3.082,
+          "end": 3.262
+        },
+        {
+          "text": "pagar",
+          "start": 3.274,
+          "end": 3.567
+        },
+        {
+          "text": "uma",
+          "start": 3.586,
+          "end": 3.879
+        },
+        {
+          "text": "entrada?",
+          "start": 3.898,
+          "end": 4.304
+        },
+        {
+          "text": "Cuidado.",
+          "start": 4.83,
+          "end": 5.375
+        },
+        {
+          "text": "Isso",
+          "start": 5.72,
+          "end": 6.007
+        },
+        {
+          "text": "tem",
+          "start": 6.025,
+          "end": 6.201
+        },
+        {
+          "text": "cara",
+          "start": 6.213,
+          "end": 6.499
+        },
+        {
+          "text": "de",
+          "start": 6.517,
+          "end": 6.694
+        },
+        {
+          "text": "golpe.",
+          "start": 6.705,
+          "end": 6.992
+        }
+      ],
+      "voiceEnd": 6.992,
+      "start": 0,
+      "end": 7.48
+    },
+    {
+      "id": "s02-como-funciona",
+      "label": "Como o golpe funciona",
+      "text": "Funciona assim: o vendedor jura que você já sai contemplado. Você paga, assina, espera, e o dinheiro nunca chega.",
+      "words": [
+        {
+          "text": "Funciona",
+          "start": 7.66,
+          "end": 8.02
+        },
+        {
+          "text": "assim:",
+          "start": 8.043,
+          "end": 8.303
+        },
+        {
+          "text": "o",
+          "start": 8.7,
+          "end": 8.885
+        },
+        {
+          "text": "vendedor",
+          "start": 8.896,
+          "end": 9.312
+        },
+        {
+          "text": "jura",
+          "start": 9.338,
+          "end": 9.638
+        },
+        {
+          "text": "que",
+          "start": 9.657,
+          "end": 9.842
+        },
+        {
+          "text": "você",
+          "start": 9.854,
+          "end": 10.154
+        },
+        {
+          "text": "já",
+          "start": 10.173,
+          "end": 10.357
+        },
+        {
+          "text": "sai",
+          "start": 10.369,
+          "end": 10.554
+        },
+        {
+          "text": "contemplado.",
+          "start": 10.565,
+          "end": 11.096
+        },
+        {
+          "text": "Você",
+          "start": 11.53,
+          "end": 11.864
+        },
+        {
+          "text": "paga,",
+          "start": 11.885,
+          "end": 12.219
+        },
+        {
+          "text": "assina,",
+          "start": 12.39,
+          "end": 12.945
+        },
+        {
+          "text": "espera,",
+          "start": 13.18,
+          "end": 13.706
+        },
+        {
+          "text": "e",
+          "start": 14.06,
+          "end": 14.24
+        },
+        {
+          "text": "o",
+          "start": 14.252,
+          "end": 14.432
+        },
+        {
+          "text": "dinheiro",
+          "start": 14.444,
+          "end": 14.85
+        },
+        {
+          "text": "nunca",
+          "start": 14.876,
+          "end": 15.169
+        },
+        {
+          "text": "chega.",
+          "start": 15.188,
+          "end": 15.481
+        }
+      ],
+      "voiceEnd": 15.481,
+      "start": 7.48,
+      "end": 15.86
+    },
+    {
+      "id": "s03-por-que",
+      "label": "Por que é mentira",
+      "text": "Mas por que isso é mentira? Porque no consórcio de verdade, a contemplação só acontece por sorteio ou por lance. Ninguém pode garantir a data.",
+      "words": [
+        {
+          "text": "Mas",
+          "start": 16.04,
+          "end": 16.231
+        },
+        {
+          "text": "por",
+          "start": 16.243,
+          "end": 16.434
+        },
+        {
+          "text": "que",
+          "start": 16.446,
+          "end": 16.637
+        },
+        {
+          "text": "isso",
+          "start": 16.65,
+          "end": 16.96
+        },
+        {
+          "text": "é",
+          "start": 16.98,
+          "end": 17.171
+        },
+        {
+          "text": "mentira?",
+          "start": 17.183,
+          "end": 17.613
+        },
+        {
+          "text": "Porque",
+          "start": 18.15,
+          "end": 18.498
+        },
+        {
+          "text": "no",
+          "start": 18.52,
+          "end": 18.734
+        },
+        {
+          "text": "consórcio",
+          "start": 18.748,
+          "end": 19.229
+        },
+        {
+          "text": "de",
+          "start": 19.26,
+          "end": 19.474
+        },
+        {
+          "text": "verdade,",
+          "start": 19.488,
+          "end": 19.608
+        },
+        {
+          "text": "a",
+          "start": 19.618,
+          "end": 19.748
+        },
+        {
+          "text": "contemplação",
+          "start": 19.765,
+          "end": 20.508
+        },
+        {
+          "text": "só",
+          "start": 20.556,
+          "end": 20.814
+        },
+        {
+          "text": "acontece",
+          "start": 20.831,
+          "end": 21.574
+        },
+        {
+          "text": "por",
+          "start": 21.621,
+          "end": 21.88
+        },
+        {
+          "text": "sorteio",
+          "start": 21.896,
+          "end": 22.316
+        },
+        {
+          "text": "ou",
+          "start": 22.343,
+          "end": 22.602
+        },
+        {
+          "text": "por",
+          "start": 22.618,
+          "end": 22.877
+        },
+        {
+          "text": "lance.",
+          "start": 22.893,
+          "end": 23.313
+        },
+        {
+          "text": "Ninguém",
+          "start": 23.33,
+          "end": 23.636
+        },
+        {
+          "text": "pode",
+          "start": 23.656,
+          "end": 23.962
+        },
+        {
+          "text": "garantir",
+          "start": 23.982,
+          "end": 24.406
+        },
+        {
+          "text": "a",
+          "start": 24.433,
+          "end": 24.622
+        },
+        {
+          "text": "data.",
+          "start": 24.634,
+          "end": 24.94
+        }
+      ],
+      "voiceEnd": 24.94,
+      "start": 15.86,
+      "end": 25.3
+    },
+    {
+      "id": "s04-lei",
+      "label": "O que diz a lei",
+      "text": "E prometer o que não pode cumprir é publicidade enganosa, proibida pelo Código de Defesa do Consumidor.",
+      "words": [
+        {
+          "text": "E",
+          "start": 25.48,
+          "end": 25.674
+        },
+        {
+          "text": "prometer",
+          "start": 25.686,
+          "end": 26.122
+        },
+        {
+          "text": "o",
+          "start": 26.15,
+          "end": 26.344
+        },
+        {
+          "text": "que",
+          "start": 26.356,
+          "end": 26.55
+        },
+        {
+          "text": "não",
+          "start": 26.563,
+          "end": 26.757
+        },
+        {
+          "text": "pode",
+          "start": 26.769,
+          "end": 27.084
+        },
+        {
+          "text": "cumprir",
+          "start": 27.104,
+          "end": 27.419
+        },
+        {
+          "text": "é",
+          "start": 27.439,
+          "end": 27.633
+        },
+        {
+          "text": "publicidade",
+          "start": 27.645,
+          "end": 28.324
+        },
+        {
+          "text": "enganosa,",
+          "start": 28.367,
+          "end": 28.631
+        },
+        {
+          "text": "proibida",
+          "start": 28.641,
+          "end": 28.915
+        },
+        {
+          "text": "pelo",
+          "start": 28.942,
+          "end": 29.241
+        },
+        {
+          "text": "Código",
+          "start": 29.26,
+          "end": 29.675
+        },
+        {
+          "text": "de",
+          "start": 29.702,
+          "end": 29.886
+        },
+        {
+          "text": "Defesa",
+          "start": 29.898,
+          "end": 30.313
+        },
+        {
+          "text": "do",
+          "start": 30.34,
+          "end": 30.524
+        },
+        {
+          "text": "Consumidor.",
+          "start": 30.536,
+          "end": 31.066
+        }
+      ],
+      "voiceEnd": 31.066,
+      "start": 25.3,
+      "end": 31.46
+    },
+    {
+      "id": "s05-protecao",
+      "label": "Como se proteger",
+      "text": "Antes de assinar, confira se a administradora é autorizada pelo Banco Central. E guarde tudo: contrato, comprovantes e conversas.",
+      "words": [
+        {
+          "text": "Antes",
+          "start": 31.64,
+          "end": 31.884
+        },
+        {
+          "text": "de",
+          "start": 31.9,
+          "end": 32.05
+        },
+        {
+          "text": "assinar,",
+          "start": 32.06,
+          "end": 32.398
+        },
+        {
+          "text": "confira",
+          "start": 32.66,
+          "end": 33.042
+        },
+        {
+          "text": "se",
+          "start": 33.067,
+          "end": 33.237
+        },
+        {
+          "text": "a",
+          "start": 33.248,
+          "end": 33.418
+        },
+        {
+          "text": "administradora",
+          "start": 33.429,
+          "end": 34.13
+        },
+        {
+          "text": "é",
+          "start": 34.175,
+          "end": 34.345
+        },
+        {
+          "text": "autorizada",
+          "start": 34.355,
+          "end": 34.95
+        },
+        {
+          "text": "pelo",
+          "start": 34.988,
+          "end": 35.265
+        },
+        {
+          "text": "Banco",
+          "start": 35.282,
+          "end": 35.558
+        },
+        {
+          "text": "Central.",
+          "start": 35.576,
+          "end": 35.852
+        },
+        {
+          "text": "E",
+          "start": 36.26,
+          "end": 36.47
+        },
+        {
+          "text": "guarde",
+          "start": 36.484,
+          "end": 36.825
+        },
+        {
+          "text": "tudo:",
+          "start": 36.847,
+          "end": 37.188
+        },
+        {
+          "text": "contrato,",
+          "start": 37.51,
+          "end": 38.083
+        },
+        {
+          "text": "comprovantes",
+          "start": 38.25,
+          "end": 38.978
+        },
+        {
+          "text": "e",
+          "start": 39.024,
+          "end": 39.278
+        },
+        {
+          "text": "conversas.",
+          "start": 39.294,
+          "end": 39.864
+        }
+      ],
+      "voiceEnd": 39.864,
+      "start": 31.46,
+      "end": 40.25
+    },
+    {
+      "id": "s06-cta",
+      "label": "Pergunta final",
+      "text": "Caiu nessa? Você pode buscar seus direitos. Agora me conta: você já recebeu uma proposta assim? Comenta aí.",
+      "words": [
+        {
+          "text": "Caiu",
+          "start": 40.43,
+          "end": 40.659
+        },
+        {
+          "text": "nessa?",
+          "start": 40.674,
+          "end": 41.046
+        },
+        {
+          "text": "Você",
+          "start": 41.39,
+          "end": 41.708
+        },
+        {
+          "text": "pode",
+          "start": 41.728,
+          "end": 42.046
+        },
+        {
+          "text": "buscar",
+          "start": 42.066,
+          "end": 42.384
+        },
+        {
+          "text": "seus",
+          "start": 42.404,
+          "end": 42.6
+        },
+        {
+          "text": "direitos.",
+          "start": 42.612,
+          "end": 43.052
+        },
+        {
+          "text": "Agora",
+          "start": 43.53,
+          "end": 43.825
+        },
+        {
+          "text": "me",
+          "start": 43.844,
+          "end": 43.975
+        },
+        {
+          "text": "conta:",
+          "start": 43.983,
+          "end": 44.196
+        },
+        {
+          "text": "você",
+          "start": 44.56,
+          "end": 44.824
+        },
+        {
+          "text": "já",
+          "start": 44.84,
+          "end": 45.003
+        },
+        {
+          "text": "recebeu",
+          "start": 45.013,
+          "end": 45.378
+        },
+        {
+          "text": "uma",
+          "start": 45.401,
+          "end": 45.665
+        },
+        {
+          "text": "proposta",
+          "start": 45.681,
+          "end": 46.046
+        },
+        {
+          "text": "assim?",
+          "start": 46.07,
+          "end": 46.333
+        },
+        {
+          "text": "Comenta",
+          "start": 46.76,
+          "end": 47.079
+        },
+        {
+          "text": "aí.",
+          "start": 47.099,
+          "end": 47.241
+        }
+      ],
+      "voiceEnd": 47.241,
+      "start": 40.25,
+      "end": 47.448
+    }
+  ]
+}

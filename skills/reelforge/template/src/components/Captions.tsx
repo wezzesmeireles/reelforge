@@ -16,13 +16,16 @@ export type CaptionTerm = { words: string[]; tone: "alert" | "gold" };
 type CapWord = Word & { color: string | null };
 type Page = { words: CapWord[]; start: number; end: number };
 
-const buildPages = (TIMELINE: TimelineData, TERMS: CaptionTerm[]): Page[] => {
+/** Cores de destaque das legendas; cada vídeo pode trazer as suas. */
+export type CaptionPalette = { gold: string; red: string };
+
+const buildPages = (TIMELINE: TimelineData, TERMS: CaptionTerm[], PAL: CaptionPalette): Page[] => {
   const words: CapWord[] = TIMELINE.scenes.flatMap((s) => s.words.map((w) => ({ ...w, color: null as string | null })));
   // marca os termos (inclui sequências de várias palavras)
   for (let i = 0; i < words.length; i++) {
     for (const term of TERMS) {
       if (term.words.every((tw, k) => words[i + k] && norm(words[i + k].text) === norm(tw))) {
-        term.words.forEach((_, k) => (words[i + k].color = term.tone === "alert" ? COLORS.red : COLORS.gold));
+        term.words.forEach((_, k) => (words[i + k].color = term.tone === "alert" ? PAL.red : PAL.gold));
       }
     }
   }
@@ -48,8 +51,8 @@ const buildPages = (TIMELINE: TimelineData, TERMS: CaptionTerm[]): Page[] => {
 
 const cache = new WeakMap<TimelineData, Page[]>();
 
-export const Captions: React.FC<{ timeline: TimelineData; terms: CaptionTerm[]; top?: number }> = ({ timeline, terms, top = 1330 }) => {
-  if (!cache.has(timeline)) cache.set(timeline, buildPages(timeline, terms));
+export const Captions: React.FC<{ timeline: TimelineData; terms: CaptionTerm[]; top?: number; palette?: CaptionPalette }> = ({ timeline, terms, top = 1330, palette = { gold: COLORS.gold, red: COLORS.red } }) => {
+  if (!cache.has(timeline)) cache.set(timeline, buildPages(timeline, terms, palette));
   const PAGES = cache.get(timeline)!;
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -97,7 +100,7 @@ export const Captions: React.FC<{ timeline: TimelineData; terms: CaptionTerm[]; 
                 WebkitTextStroke: "1.5px rgba(0,0,0,.35)",
                 padding: w.color && active ? "0 10px" : 0,
                 borderRadius: 12,
-                background: w.color && active ? `${w.color === COLORS.red ? "rgba(229,57,53,.16)" : "rgba(197,165,114,.14)"}` : "transparent",
+                background: w.color && active ? `${w.color}26` : "transparent",
               }}
             >
               {w.text}

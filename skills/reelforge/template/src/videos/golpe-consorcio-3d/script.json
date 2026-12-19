@@ -1,0 +1,14 @@
+{
+  "slug": "golpe-consorcio-3d",
+  "title": "Golpe do consórcio — explicado em 3D",
+  "voice": { "provider": "elevenlabs", "voiceName": "Will – Slow, Confident and Distant" },
+  "gapAfterSceneSec": 0.35,
+  "scenes": [
+    { "id": "s01-gancho", "label": "Gancho", "narration": "Te prometeram crédito garantido em poucos dias, é só pagar uma entrada? Cuidado. Isso tem cara de golpe." },
+    { "id": "s02-como-funciona", "label": "Como o golpe funciona", "narration": "Funciona assim: o vendedor jura que você já sai contemplado. Você paga, assina, espera, e o dinheiro nunca chega." },
+    { "id": "s03-por-que", "label": "Por que é mentira", "narration": "Mas por que isso é mentira? Porque no consórcio de verdade, a contemplação só acontece por sorteio ou por lance. Ninguém pode garantir a data." },
+    { "id": "s04-lei", "label": "O que diz a lei", "narration": "E prometer o que não pode cumprir é publicidade enganosa, proibida pelo Código de Defesa do Consumidor." },
+    { "id": "s05-protecao", "label": "Como se proteger", "narration": "Antes de assinar, confira se a administradora é autorizada pelo Banco Central. E guarde tudo: contrato, comprovantes e conversas." },
+    { "id": "s06-cta", "label": "Pergunta final", "narration": "Caiu nessa? Você pode buscar seus direitos. Agora me conta: você já recebeu uma proposta assim? Comenta aí." }
+  ]
+}

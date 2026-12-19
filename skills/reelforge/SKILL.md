@@ -1,16 +1,18 @@
 ---
 name: reelforge
-description: Forja Reels/TikTok/Shorts animados de ~60 s (1080×1920, PT-BR) sobre QUALQUER nicho — finanças, saúde, tecnologia, receitas, curiosidades, marketing, educação, direito, produtos — do roteiro ao MP4 masterizado. Usa motion design com personagem ilustrado vivendo a história, narração gerada pelo próprio Claude no ElevenLabs (via navegador do app ou API), legendas palavra a palavra, efeitos sonoros e trilha original, render no Remotion e master em -14 LUFS. Use sempre que o usuário pedir um vídeo, reels, tiktok, short, "vídeo animado", "roteiro + vídeo", explainer ou conteúdo vertical sobre qualquer tema, mesmo sem citar Remotion ou ElevenLabs. Use também para refazer, ajustar cenas ou re-renderizar um vídeo feito com ela.
+description: Forja Reels/TikTok/Shorts animados de ~60 s (1080×1920, PT-BR) sobre QUALQUER nicho — finanças, saúde, tecnologia, receitas, curiosidades, marketing, educação, direito, produtos — do roteiro ao MP4 masterizado, em 2D (personagem ilustrado) ou 3D (Three.js). Usa motion design com personagem ilustrado vivendo a história ou cenas 3D com objetos e câmera de cinema, narração gerada pelo próprio Claude no ElevenLabs (via navegador do app ou API), legendas palavra a palavra, efeitos sonoros e trilha original, render no Remotion e master em -14 LUFS. Use sempre que o usuário pedir um vídeo, reels, tiktok, short, "vídeo animado", "vídeo 3D", "roteiro + vídeo", explainer ou conteúdo vertical sobre qualquer tema, mesmo sem citar Remotion ou ElevenLabs. Use também para refazer, ajustar cenas ou re-renderizar um vídeo feito com ela.
 ---
 
 # ReelForge: vídeos verticais animados (Remotion + ElevenLabs)
 
-O projeto-modelo completo está em `template/`, ao lado deste arquivo. Ele traz o código, os scripts, os efeitos sonoros e dois vídeos de exemplo. Comece sempre por ele e não reescreva do zero: o alinhamento de áudio, a masterização e o rig do personagem levaram muitas iterações para acertar.
+O projeto-modelo completo está em `template/`, ao lado deste arquivo. Ele traz o código, os scripts, os efeitos sonoros, um kit 3D e quatro vídeos de exemplo (2D: `golpe-do-consorcio`, `auxilio-doenca`, `reelforge-promo`; 3D: `golpe-consorcio-3d`).
+
+**Vídeo de espaço, astronomia ou ciência visual** (planetas, buraco negro, marés, "e se o Sol…")? Use o plugin **espaco-em-codigo**, que vem no mesmo marketplace (`/plugin install espaco-em-codigo@reelforge`). Ele tem licença própria: todo vídeo publicado com ele leva a marca d’água do canal dele. Avise o usuário disso antes de começar. Para os demais temas, mesmo em 3D, use o kit 3D desta skill. Comece sempre por ele e não reescreva do zero: o alinhamento de áudio, a masterização e o rig do personagem levaram muitas iterações para acertar.
 
 ## Princípios
 
 - **Qualquer nicho.** A skill serve para Reels de qualquer tema. Os dois exemplos do template (golpe do consórcio, auxílio-doença) são só exemplos de código. Não puxe o vídeo para o jurídico, nem para a paleta navy+dourado, a balança ou "conheça seus direitos", a não ser que o tema seja esse. Para cada vídeo, adapte ao nicho:
-  - **paleta:** troque os valores de `COLORS` em `brand.ts`. Exemplos: finanças em verde/grafite, saúde em azul-claro, comida em laranja/creme, tech em roxo/ciano;
+  - **paleta:** crie `src/videos/<slug>/palette.ts` exportando `COLORS` (espalhe `...BASE` de `brand.ts` e troque os valores). Importe dele nas cenas e passe `palette` para `<Captions>`. Não altere `brand.ts`, que mudaria todos os vídeos. Exemplo pronto: `reelforge-promo`. Sugestões: finanças em verde/grafite, saúde em azul-claro, comida em laranja/creme, tech em roxo/ciano, jurídico em navy/dourado (o padrão);
   - **cenário:** reaproveite `HomeBackdrop`, `WorkplaceBackdrop`, `OfficeBackdrop` ou `GraphicBackdrop`, ou desenhe um novo no mesmo estilo flat (cozinha, academia, sala de aula…);
   - **figurino e props do personagem:** cores de `LOOKS` e acessórios como capacete, termômetro e celular;
   - **chamada final:** `BRAND.cta`, que pode ser "SIGA PARA MAIS", "SALVE ESTE VÍDEO" etc.
@@ -51,13 +53,22 @@ cp .env.example .env
    - **história:** personagem vive o problema → descobre → resolve;
    - **antes e depois / mito vs verdade.**
 
-   O gancho dos primeiros 2 s é uma pergunta, uma dor ou uma promessa concreta. O CTA final é seguir, salvar ou compartilhar.
+   **Retenção.** Cada regra mantém a pessoa assistindo até o fim:
+   - **gancho em até 2 s:** uma pergunta, uma dor ou uma promessa concreta;
+   - **um gancho novo a cada ~10 s:** uma pergunta ("mas por que isso é mentira?"), uma virada ou um número;
+   - **um texto por vez na tela:** quem assiste não lê;
+   - **mostre o objeto real** de que a frase fala;
+   - **câmera nunca parada.**
+
+   O fim nunca pode parecer fim: nada de "tchau", fade para preto ou acorde final. O último quadro segue em movimento. Termine com uma pergunta direta para comentar ("você já recebeu uma proposta assim? comenta aí") ou com o CTA de palavra-chave ("comente REEL que eu te mando o link").
 2. Use cerca de 140–155 palavras no total, o que dá ~63 s de fala; o import acelera ×1,05 e fecha em ~60 s.
 3. Se o vídeo afirma fatos (números, regras, prazos, dados de saúde ou dinheiro), confira na fonte primária antes de animar, com um subagente web-fetch se precisar. Mostre a fonte em letra pequena no cartão (prop `source`).
 4. Crie `src/videos/<slug>/` copiando `src/videos/auxilio-doenca/`. Edite `script.json`: `slug`, `title` e `scenes[].id/label/narration`. Os ids das cenas precisam bater com os componentes.
 5. Salve um `ROTEIRO-<slug>.md` com o texto e as fontes. Ele também é um entregável.
 
 ## 3. Narração
+
+Se o ElevenLabs pedir login no navegador do app, peça ao usuário para entrar no painel, sem digitar senha por ele. Confira a voz depois de entrar: ela pode voltar para outra (ex.: "Roger").
 
 Siga `references/elevenlabs.md`. Em resumo:
 
@@ -99,6 +110,44 @@ Leia `references/componentes.md` antes de escrever cenas: ele lista o rig do per
 - Faça uma `Thumbnail.tsx`: personagem no momento mais forte + título curto.
 
 Rode `npm run check` depois de cada leva de cenas.
+
+## 4b. Vídeo em 3D
+
+Use quando o usuário pedir "3D" ou quando objetos reais girando e uma câmera de cinema explicarem melhor que o personagem 2D. O kit está em `src/components/three/Kit3D.tsx` (Three.js + `@remotion/three`, só primitivas, sem modelos nem HDR de terceiros). O exemplo completo é `src/videos/golpe-consorcio-3d/`.
+
+- **Estrutura de cada cena:**
+  - fundo 2D (`GraphicBackdrop` + `Particles`);
+  - `<Stage3D cam={…} shake={…} alarm={…}>` com os objetos;
+  - por cima, os títulos e cartões 2D (`GoldTitle`, `LawCard`, `StepPill`) e as legendas.
+  - O canvas 3D é transparente.
+- **Câmera:** keyframes `{at, v:{x,y,z,tx,ty,tz}}` ancorados em `cueFrame`. Ela já deriva sozinha, e `shake` dá o tranco nos impactos. Viaje pela cena (ex.: `x` de 0 → 3,2 → 6,4, um objeto por etapa).
+- **Objetos prontos:**
+  - `Card3D`: carta de crédito, com verso GOLPE;
+  - `Coin` e `CoinRain`;
+  - `Phone3D` (mensagem), `Paper3D` (contrato com assinatura animada) e `Calendar3D`;
+  - `LotteryGlobe` (sorteio) e `Gavel` (lance/leilão);
+  - `Billboard3D` (anúncio com X) e `Shield3D` (lei/proteção);
+  - `Bank3D` (instituição), `CheckBadge` e `DocCard`;
+  - `Scales3D` e `Bubble3D` (comentário).
+  - Texto sobre objeto: `useTextTexture` desenha num canvas 2D.
+- **Medidas:** com a câmera a z≈8, a tela mostra ~3,3 × 5,8 unidades.
+  - Os objetos devem caber em y ∈ [-1; 0,9]. Acima ficam os cartões 2D (até ~640 px) e abaixo, as legendas (1340 px).
+  - Comece com escala menor: objetos grandes demais cobrem cartões e legendas. Foi o erro mais comum.
+- **Render:** `remotion.config.ts` usa `setChromiumOpenGlRenderer("angle")` (GPU). Se o WebGL falhar, rode com `REMOTION_GL=swangle`, que usa software e é mais lento.
+  - O 3D renderiza mais devagar: rode o render final em segundo plano.
+- Sempre confira stills de cada cena antes do render final.
+
+## Efeitos sonoros
+
+- **Biblioteca Pixabay** (`.mp3`): whoosh, impacto, glitch, pop, click, ping, chime, sparkle, error, notification, riser, typing, key-press.
+- **Sintetizados pelo projeto** (`gen-*.wav`, MIT, `npm run sfx`):
+  - movimento: `gen-whoosh-3d`, `gen-swoosh-up`, `gen-swoosh-down`, `gen-riser`;
+  - impacto: `gen-impact-3d`, `gen-sub-drop`, `gen-braam` (tensão), `gen-stamp`;
+  - dinheiro: `gen-coin`, `gen-cash`;
+  - tensão e tempo: `gen-heartbeat`, `gen-clock`, `gen-tick`;
+  - interface: `gen-buzz` (celular vibrando), `gen-success`, `gen-fail`, `gen-lock`, `gen-paper`, `gen-glitch`.
+- Para um som novo, acrescente uma receita em `scripts/generate-sfx.ts`.
+- Só adicione arquivos de terceiros com licença que permita redistribuição (CC0, Pixabay) e registre em `CREDITS.md`.
 
 ## 5. Revisar e renderizar
 

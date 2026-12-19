@@ -1,0 +1,687 @@
+{
+  "generatedWith": {
+    "provider": "elevenlabs (site)",
+    "source": "narracao-original.mp3",
+    "tempo": 1.05,
+    "alignment": "VoiceStudio faster-whisper (trechos) + energia do áudio (palavras)"
+  },
+  "sampleRate": 48000,
+  "durationSec": 46.156,
+  "scenes": [
+    {
+      "id": "s01-gancho",
+      "label": "Gancho",
+      "text": "E se você pudesse criar um Reels inteiro, animado e narrado, só pedindo para uma inteligência artificial?",
+      "words": [
+        {
+          "text": "E",
+          "start": 0.31,
+          "end": 0.495
+        },
+        {
+          "text": "se",
+          "start": 0.507,
+          "end": 0.692
+        },
+        {
+          "text": "você",
+          "start": 0.704,
+          "end": 1.004
+        },
+        {
+          "text": "pudesse",
+          "start": 1.024,
+          "end": 1.44
+        },
+        {
+          "text": "criar",
+          "start": 1.467,
+          "end": 1.652
+        },
+        {
+          "text": "um",
+          "start": 1.663,
+          "end": 1.848
+        },
+        {
+          "text": "Reels",
+          "start": 1.86,
+          "end": 2.045
+        },
+        {
+          "text": "inteiro,",
+          "start": 2.057,
+          "end": 2.473
+        },
+        {
+          "text": "animado",
+          "start": 2.66,
+          "end": 3.176
+        },
+        {
+          "text": "e",
+          "start": 3.209,
+          "end": 3.389
+        },
+        {
+          "text": "narrado,",
+          "start": 3.4,
+          "end": 3.804
+        },
+        {
+          "text": "só",
+          "start": 3.96,
+          "end": 4.12
+        },
+        {
+          "text": "pedindo",
+          "start": 4.13,
+          "end": 4.49
+        },
+        {
+          "text": "para",
+          "start": 4.513,
+          "end": 4.773
+        },
+        {
+          "text": "uma",
+          "start": 4.789,
+          "end": 5.049
+        },
+        {
+          "text": "inteligência",
+          "start": 5.066,
+          "end": 5.625
+        },
+        {
+          "text": "artificial?",
+          "start": 5.661,
+          "end": 6.121
+        }
+      ],
+      "voiceEnd": 6.121,
+      "start": 0,
+      "end": 6.47
+    },
+    {
+      "id": "s02-dor",
+      "label": "A dor",
+      "text": "Roteiro, gravação, narração, legenda, edição. Fazer um vídeo desses leva horas. Às vezes, dias.",
+      "words": [
+        {
+          "text": "Roteiro,",
+          "start": 6.65,
+          "end": 6.725
+        },
+        {
+          "text": "gravação,",
+          "start": 6.84,
+          "end": 7.634
+        },
+        {
+          "text": "narração,",
+          "start": 7.685,
+          "end": 8.479
+        },
+        {
+          "text": "legenda,",
+          "start": 8.53,
+          "end": 9.324
+        },
+        {
+          "text": "edição.",
+          "start": 9.375,
+          "end": 10.169
+        },
+        {
+          "text": "Fazer",
+          "start": 10.64,
+          "end": 10.94
+        },
+        {
+          "text": "um",
+          "start": 10.959,
+          "end": 11.143
+        },
+        {
+          "text": "vídeo",
+          "start": 11.155,
+          "end": 11.455
+        },
+        {
+          "text": "desses",
+          "start": 11.474,
+          "end": 11.773
+        },
+        {
+          "text": "leva",
+          "start": 11.792,
+          "end": 12.092
+        },
+        {
+          "text": "horas.",
+          "start": 12.111,
+          "end": 12.411
+        },
+        {
+          "text": "Às",
+          "start": 12.67,
+          "end": 12.984
+        },
+        {
+          "text": "vezes,",
+          "start": 13.004,
+          "end": 13.514
+        },
+        {
+          "text": "dias.",
+          "start": 13.546,
+          "end": 13.86
+        }
+      ],
+      "voiceEnd": 13.86,
+      "start": 6.47,
+      "end": 14.12
+    },
+    {
+      "id": "s03-solucao",
+      "label": "A solução",
+      "text": "Conheça o ReelForge: uma skill gratuita para o Claude Code. Você diz o tema, e ele faz todo o resto.",
+      "words": [
+        {
+          "text": "Conheça",
+          "start": 14.3,
+          "end": 14.827
+        },
+        {
+          "text": "o",
+          "start": 14.86,
+          "end": 15.095
+        },
+        {
+          "text": "ReelForge:",
+          "start": 15.11,
+          "end": 15.636
+        },
+        {
+          "text": "uma",
+          "start": 15.94,
+          "end": 16.204
+        },
+        {
+          "text": "skill",
+          "start": 16.221,
+          "end": 16.384
+        },
+        {
+          "text": "gratuita",
+          "start": 16.394,
+          "end": 16.76
+        },
+        {
+          "text": "para",
+          "start": 16.783,
+          "end": 17.048
+        },
+        {
+          "text": "o",
+          "start": 17.065,
+          "end": 17.227
+        },
+        {
+          "text": "Claude",
+          "start": 17.238,
+          "end": 17.502
+        },
+        {
+          "text": "Code.",
+          "start": 17.519,
+          "end": 17.783
+        },
+        {
+          "text": "Você",
+          "start": 18.22,
+          "end": 18.47
+        },
+        {
+          "text": "diz",
+          "start": 18.486,
+          "end": 18.64
+        },
+        {
+          "text": "o",
+          "start": 18.65,
+          "end": 18.804
+        },
+        {
+          "text": "tema,",
+          "start": 18.814,
+          "end": 19.064
+        },
+        {
+          "text": "e",
+          "start": 19.26,
+          "end": 19.406
+        },
+        {
+          "text": "ele",
+          "start": 19.415,
+          "end": 19.652
+        },
+        {
+          "text": "faz",
+          "start": 19.667,
+          "end": 19.812
+        },
+        {
+          "text": "todo",
+          "start": 19.822,
+          "end": 20.058
+        },
+        {
+          "text": "o",
+          "start": 20.073,
+          "end": 20.219
+        },
+        {
+          "text": "resto.",
+          "start": 20.228,
+          "end": 20.465
+        }
+      ],
+      "voiceEnd": 20.465,
+      "start": 14.12,
+      "end": 20.77
+    },
+    {
+      "id": "s04-como-funciona",
+      "label": "Como funciona",
+      "text": "Ele escreve o roteiro, gera a narração, anima um personagem, sincroniza as legendas palavra por palavra e ainda coloca efeitos sonoros e trilha original.",
+      "words": [
+        {
+          "text": "Ele",
+          "start": 20.95,
+          "end": 21.175
+        },
+        {
+          "text": "escreve",
+          "start": 21.189,
+          "end": 21.501
+        },
+        {
+          "text": "o",
+          "start": 21.521,
+          "end": 21.66
+        },
+        {
+          "text": "roteiro,",
+          "start": 21.668,
+          "end": 21.98
+        },
+        {
+          "text": "gera",
+          "start": 22.15,
+          "end": 22.457
+        },
+        {
+          "text": "a",
+          "start": 22.477,
+          "end": 22.666
+        },
+        {
+          "text": "narração,",
+          "start": 22.678,
+          "end": 23.103
+        },
+        {
+          "text": "anima",
+          "start": 23.3,
+          "end": 23.821
+        },
+        {
+          "text": "um",
+          "start": 23.855,
+          "end": 24.086
+        },
+        {
+          "text": "personagem,",
+          "start": 24.101,
+          "end": 24.477
+        },
+        {
+          "text": "sincroniza",
+          "start": 24.487,
+          "end": 24.874
+        },
+        {
+          "text": "as",
+          "start": 24.909,
+          "end": 25.102
+        },
+        {
+          "text": "legendas",
+          "start": 25.114,
+          "end": 25.547
+        },
+        {
+          "text": "palavra",
+          "start": 25.575,
+          "end": 26.008
+        },
+        {
+          "text": "por",
+          "start": 26.036,
+          "end": 26.229
+        },
+        {
+          "text": "palavra",
+          "start": 26.241,
+          "end": 26.674
+        },
+        {
+          "text": "e",
+          "start": 26.702,
+          "end": 26.895
+        },
+        {
+          "text": "ainda",
+          "start": 26.907,
+          "end": 27.22
+        },
+        {
+          "text": "coloca",
+          "start": 27.24,
+          "end": 27.673
+        },
+        {
+          "text": "efeitos",
+          "start": 27.701,
+          "end": 28.134
+        },
+        {
+          "text": "sonoros",
+          "start": 28.162,
+          "end": 28.595
+        },
+        {
+          "text": "e",
+          "start": 28.623,
+          "end": 28.816
+        },
+        {
+          "text": "trilha",
+          "start": 28.828,
+          "end": 29.141
+        },
+        {
+          "text": "original.",
+          "start": 29.161,
+          "end": 29.715
+        }
+      ],
+      "voiceEnd": 29.715,
+      "start": 20.77,
+      "end": 29.95
+    },
+    {
+      "id": "s05-resultado",
+      "label": "Resultado",
+      "text": "No final, você recebe o vídeo pronto, em alta qualidade, no formato certinho para Reels, TikTok e Shorts. E serve para qualquer nicho.",
+      "words": [
+        {
+          "text": "No",
+          "start": 30.13,
+          "end": 30.305
+        },
+        {
+          "text": "final,",
+          "start": 30.317,
+          "end": 30.602
+        },
+        {
+          "text": "você",
+          "start": 30.75,
+          "end": 31.015
+        },
+        {
+          "text": "recebe",
+          "start": 31.032,
+          "end": 31.399
+        },
+        {
+          "text": "o",
+          "start": 31.422,
+          "end": 31.586
+        },
+        {
+          "text": "vídeo",
+          "start": 31.596,
+          "end": 31.861
+        },
+        {
+          "text": "pronto,",
+          "start": 31.878,
+          "end": 32.143
+        },
+        {
+          "text": "em",
+          "start": 32.29,
+          "end": 32.546
+        },
+        {
+          "text": "alta",
+          "start": 32.562,
+          "end": 32.978
+        },
+        {
+          "text": "qualidade,",
+          "start": 33.005,
+          "end": 33.741
+        },
+        {
+          "text": "no",
+          "start": 33.788,
+          "end": 34.044
+        },
+        {
+          "text": "formato",
+          "start": 34.06,
+          "end": 34.636
+        },
+        {
+          "text": "certinho",
+          "start": 34.673,
+          "end": 35.248
+        },
+        {
+          "text": "para",
+          "start": 35.285,
+          "end": 35.701
+        },
+        {
+          "text": "Reels,",
+          "start": 35.728,
+          "end": 35.984
+        },
+        {
+          "text": "TikTok",
+          "start": 36.16,
+          "end": 36.539
+        },
+        {
+          "text": "e",
+          "start": 36.563,
+          "end": 36.797
+        },
+        {
+          "text": "Shorts.",
+          "start": 36.812,
+          "end": 37.035
+        },
+        {
+          "text": "E",
+          "start": 37.045,
+          "end": 37.278
+        },
+        {
+          "text": "serve",
+          "start": 37.294,
+          "end": 37.697
+        },
+        {
+          "text": "para",
+          "start": 37.723,
+          "end": 38.126
+        },
+        {
+          "text": "qualquer",
+          "start": 38.152,
+          "end": 38.555
+        },
+        {
+          "text": "nicho.",
+          "start": 38.581,
+          "end": 38.984
+        }
+      ],
+      "voiceEnd": 38.984,
+      "start": 29.95,
+      "end": 39.034
+    },
+    {
+      "id": "s06-cta",
+      "label": "Revelação e CTA",
+      "text": "E o melhor: este vídeo que você está vendo foi feito inteirinho com ele. Quer usar também? Comente REEL, que eu te mando o link.",
+      "words": [
+        {
+          "text": "E",
+          "start": 39,
+          "end": 39.137
+        },
+        {
+          "text": "o",
+          "start": 39.146,
+          "end": 39.284
+        },
+        {
+          "text": "melhor:",
+          "start": 39.292,
+          "end": 39.516
+        },
+        {
+          "text": "este",
+          "start": 39.86,
+          "end": 40.129
+        },
+        {
+          "text": "vídeo",
+          "start": 40.146,
+          "end": 40.416
+        },
+        {
+          "text": "que",
+          "start": 40.433,
+          "end": 40.598
+        },
+        {
+          "text": "você",
+          "start": 40.609,
+          "end": 40.878
+        },
+        {
+          "text": "está",
+          "start": 40.895,
+          "end": 41.165
+        },
+        {
+          "text": "vendo",
+          "start": 41.182,
+          "end": 41.451
+        },
+        {
+          "text": "foi",
+          "start": 41.468,
+          "end": 41.634
+        },
+        {
+          "text": "feito",
+          "start": 41.644,
+          "end": 41.914
+        },
+        {
+          "text": "inteirinho",
+          "start": 41.931,
+          "end": 42.407
+        },
+        {
+          "text": "com",
+          "start": 42.437,
+          "end": 42.603
+        },
+        {
+          "text": "ele.",
+          "start": 42.614,
+          "end": 42.883
+        },
+        {
+          "text": "Quer",
+          "start": 43.27,
+          "end": 43.42
+        },
+        {
+          "text": "usar",
+          "start": 43.43,
+          "end": 43.674
+        },
+        {
+          "text": "também?",
+          "start": 43.69,
+          "end": 43.934
+        },
+        {
+          "text": "Comente",
+          "start": 44.27,
+          "end": 44.765
+        },
+        {
+          "text": "REEL,",
+          "start": 44.796,
+          "end": 45.016
+        },
+        {
+          "text": "que",
+          "start": 45.23,
+          "end": 45.321
+        },
+        {
+          "text": "eu",
+          "start": 45.327,
+          "end": 45.417
+        },
+        {
+          "text": "te",
+          "start": 45.423,
+          "end": 45.514
+        },
+        {
+          "text": "mando",
+          "start": 45.52,
+          "end": 45.667
+        },
+        {
+          "text": "o",
+          "start": 45.677,
+          "end": 45.768
+        },
+        {
+          "text": "link.",
+          "start": 45.773,
+          "end": 45.864
+        }
+      ],
+      "voiceEnd": 45.864,
+      "start": 39.034,
+      "end": 46.156
+    }
+  ]
+}
