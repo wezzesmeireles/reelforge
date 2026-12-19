@@ -100,7 +100,10 @@ Use `faceY` ≈ 1090–1235 e `width` ≈ 560–860. Mantenha o rosto acima das 
 
 | Peça | Uso |
 |---|---|
-| `Stage3D cam shake alarm accent floor` | canvas 3D transparente, luzes, reflexos (RoomEnvironment) e chão de sombra |
+| `Stage3D cam shake alarm orbit world floorY` | mundo 3D: chão espelhado (Reflector), névoa, grade, barras de luz, poeira, feixe, luzes e reflexos (RoomEnvironment); `world={false}` = canvas transparente |
+| `Text3D text size depth mat at exitAt maxWidth stagger` | título em letras 3D extrudadas (Droid Sans Bold, com acentos), entrada letra a letra |
+| `Panel3D at exitAt kicker title body source tone width` | painel de vidro 3D para lei, dica ou pergunta |
+| `Arrow3D` | seta 3D quicando ("comenta aí") |
 | `Coin`, `CoinRain at count seed spread y0` | moedas; chuva determinística |
 | `Card3D front` | carta/cartão com frente dourada e verso "GOLPE" (gire 180° no eixo y) |
 | `Phone3D message from show` | celular com balão de mensagem |

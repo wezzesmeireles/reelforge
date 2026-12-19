@@ -115,12 +115,17 @@ Rode `npm run check` depois de cada leva de cenas.
 
 Use quando o usuário pedir "3D" ou quando objetos reais girando e uma câmera de cinema explicarem melhor que o personagem 2D. O kit está em `src/components/three/Kit3D.tsx` (Three.js + `@remotion/three`, só primitivas, sem modelos nem HDR de terceiros). O exemplo completo é `src/videos/golpe-consorcio-3d/`.
 
-- **Estrutura de cada cena:**
-  - fundo 2D (`GraphicBackdrop` + `Particles`);
-  - `<Stage3D cam={…} shake={…} alarm={…}>` com os objetos;
-  - por cima, os títulos e cartões 2D (`GoldTitle`, `LawCard`, `StepPill`) e as legendas.
-  - O canvas 3D é transparente.
-- **Câmera:** keyframes `{at, v:{x,y,z,tx,ty,tz}}` ancorados em `cueFrame`. Ela já deriva sozinha, e `shake` dá o tranco nos impactos. Viaje pela cena (ex.: `x` de 0 → 3,2 → 6,4, um objeto por etapa).
+- **Tudo dentro do mundo 3D.** Usuários pedem "mais 3D" quando títulos e cartões ficam em 2D por cima. Por isso, faça assim:
+  - `<Stage3D cam shake alarm orbit>` já cria o mundo: chão espelhado com reflexo, névoa, grade, barras de luz no fundo, poeira e feixe de luz;
+  - títulos em `Text3D`: letras extrudadas com bisel, que entram uma a uma (`at`, `exitAt`, `mat` gold/white/red/green, `maxWidth`);
+  - cartões de lei e dicas em `Panel3D`: painel de vidro com espessura, que gira ao entrar;
+  - rótulos de etapa em `Text3D` sobre cada objeto;
+  - a seta de "comenta aí" é `Arrow3D`.
+  - Só as legendas (e, se quiser, `AlertPulse`) ficam em 2D.
+  - `world={false}` volta ao canvas transparente sobre um fundo 2D.
+- **Câmera:** keyframes `{at, v:{x,y,z,tx,ty,tz}}` ancorados em `cueFrame`.
+  - `orbit` (0,1–0,2) gira lentamente em volta do alvo; `shake` dá o tranco nos impactos.
+  - Abra com mergulho (do alto e longe para perto) e viaje pela cena (ex.: `x` de 0 → 3,4 → 6,8, um objeto e um rótulo 3D por etapa).
 - **Objetos prontos:**
   - `Card3D`: carta de crédito, com verso GOLPE;
   - `Coin` e `CoinRain`;
@@ -130,8 +135,10 @@ Use quando o usuário pedir "3D" ou quando objetos reais girando e uma câmera d
   - `Bank3D` (instituição), `CheckBadge` e `DocCard`;
   - `Scales3D` e `Bubble3D` (comentário).
   - Texto sobre objeto: `useTextTexture` desenha num canvas 2D.
-- **Medidas:** com a câmera a z≈8, a tela mostra ~3,3 × 5,8 unidades.
-  - Os objetos devem caber em y ∈ [-1; 0,9]. Acima ficam os cartões 2D (até ~640 px) e abaixo, as legendas (1340 px).
+- **Medidas:** com a câmera a z≈7–8 e alvo em y≈0,3, a tela mostra ~3 × 5,5 unidades.
+  - Títulos 3D em y 1,2–2,1, objetos em y -0,8–0,9 e chão em -1,25. Abaixo de ~-0,9 a legenda cobre.
+  - Texto 3D e painéis com no máximo ~2,6–2,8 de largura, porque a órbita corta as bordas.
+  - A fonte 3D é a Droid Sans Bold (vem com o Three.js e tem acentos).
   - Comece com escala menor: objetos grandes demais cobrem cartões e legendas. Foi o erro mais comum.
 - **Render:** `remotion.config.ts` usa `setChromiumOpenGlRenderer("angle")` (GPU). Se o WebGL falhar, rode com `REMOTION_GL=swangle`, que usa software e é mais lento.
   - O 3D renderiza mais devagar: rode o render final em segundo plano.

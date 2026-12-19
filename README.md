@@ -56,14 +56,14 @@ O ReelForge adapta paleta, cenário, personagem e chamada final ao tema de cada 
 
 ## 🧊 Agora também em 3D
 
-Peça *"faz em 3D"*. O ReelForge monta a cena com objetos 3D reais, câmera de cinema que viaja entre as etapas, reflexos e sombras, tudo em código (Three.js), sem modelos de terceiros.
+Peça *"faz em 3D"*. O ReelForge monta tudo dentro de um mundo 3D: títulos em letras 3D que entram uma a uma, cartões de vidro flutuando, chão espelhado, névoa e câmera de cinema que orbita e viaja entre as etapas. Tudo é feito em código (Three.js), sem modelos de terceiros.
 
 <div align="center">
 <table>
   <tr>
     <td align="center"><img src="docs/demo-3d-golpe.gif" width="220" alt="Carta de crédito 3D virando GOLPE"/><br/><sub><b>Virada no gancho</b><br/>a carta "garantida" vira GOLPE</sub></td>
     <td align="center"><img src="docs/demo-3d-sorteio.gif" width="220" alt="Globo de sorteio 3D com cartão da lei"/><br/><sub><b>Explicação com objeto real</b><br/>globo do sorteio + cartão da lei</sub></td>
-    <td align="center"><img src="docs/demo-3d-banco.gif" width="220" alt="Prédio do Banco Central em 3D"/><br/><sub><b>Câmera que viaja</b><br/>prédio sobe, selo de autorizada</sub></td>
+    <td align="center"><img src="docs/demo-3d-banco.gif" width="220" alt="Pergunta final em letras 3D"/><br/><sub><b>Tudo em 3D</b><br/>letras 3D, balão e seta</sub></td>
   </tr>
 </table>
 </div>

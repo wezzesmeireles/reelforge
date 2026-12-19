@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "ReelForge — skill do Claude Code que forja vídeos verticais animados (Reels, TikTok, Shorts) do roteiro ao MP4.",
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "plugins": [
     {
       "name": "reelforge",
       "source": "./",
       "description": "Reels/TikTok/Shorts animados sobre qualquer nicho, em 2D (personagem) ou 3D (Three.js), com narração ElevenLabs, legendas palavra a palavra, SFX, trilha original e master -14 LUFS (Remotion).",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "category": "media",
       "keywords": [
         "video",

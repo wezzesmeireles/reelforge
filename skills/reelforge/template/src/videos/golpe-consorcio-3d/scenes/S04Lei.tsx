@@ -1,19 +1,15 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { GraphicBackdrop, Particles } from "../../../components/Backgrounds";
-import { AlertPulse, GoldTitle, LawCard } from "../../../components/Overlays";
-import { Billboard3D, Shield3D, Stage3D, useEnter } from "../../../components/three/Kit3D";
-import { COLORS } from "../../../config/brand";
+import { AlertPulse } from "../../../components/Overlays";
+import { Billboard3D, Panel3D, Shield3D, Stage3D, Text3D, useEnter } from "../../../components/three/Kit3D";
 import { cueFrame } from "../timeline";
-import { Window } from "../ui";
 
 const ID = "s04-lei";
 
-/** Cena 04 — O que diz a lei: o anúncio "contemplação garantida" leva um X; o escudo do CDC entra na frente. */
+/** Cena 04 — O anúncio "contemplação garantida" leva um X; "PUBLICIDADE ENGANOSA" em 3D; o escudo do CDC entra e o painel do art. 37 flutua. */
 export const S04Lei: React.FC = () => {
   const frame = useCurrentFrame();
   const prometer = cueFrame(ID, "prometer");
-  const publicidade = cueFrame(ID, "publicidade");
   const enganosa = cueFrame(ID, "enganosa");
   const proibida = cueFrame(ID, "proibida");
   const codigo = cueFrame(ID, "codigo");
@@ -21,26 +17,25 @@ export const S04Lei: React.FC = () => {
   const cross = useEnter(enganosa, { damping: 10, stiffness: 260, mass: 0.6 });
   const shield = useEnter(proibida - 4, { damping: 12, stiffness: 160, mass: 0.9 });
   const t = frame / 30;
+  const red = frame >= enganosa && frame < proibida;
   return (
     <AbsoluteFill>
-      <GraphicBackdrop accent={frame >= enganosa && frame < proibida ? COLORS.red : COLORS.gold} />
-      <Particles count={16} />
       <Stage3D
+        orbit={0.14}
         cam={[
-          { at: 0, v: { x: 0.8, y: 0.6, z: 9, tx: 0, ty: -0.3, tz: 0 } },
-          { at: publicidade, v: { x: -0.4, y: 0.3, z: 7.4, tx: 0, ty: -0.35, tz: 0 } },
-          { at: proibida, v: { x: 0, y: 0.2, z: 6.8, tx: 0, ty: -0.45, tz: 0 } },
+          { at: 0, v: { x: 1.6, y: 1.2, z: 9, tx: 0, ty: 0.3, tz: 0 } },
+          { at: enganosa, v: { x: -0.6, y: 0.5, z: 7.6, tx: 0, ty: 0.3, tz: 0 } },
+          { at: proibida, v: { x: 0.3, y: 0.3, z: 7, tx: 0, ty: 0.3, tz: 0 } },
         ]}
         shake={[{ at: 0, v: 0 }, { at: enganosa, v: 0.8 }, { at: enganosa + 8, v: 0 }, { at: proibida + 4, v: 0.6 }, { at: proibida + 12, v: 0 }]}
-        alarm={frame >= enganosa && frame < proibida ? 1 : 0}
+        alarm={red ? 1 : 0}
       >
-        <Billboard3D position={[0, -0.2 + (1 - board) * -3, -0.6 - shield * 0.6]} rotation={[0, -0.15 + Math.sin(t) * 0.05, 0]} scale={0.95} text="CONTEMPLAÇÃO GARANTIDA!" sub="crédito em 5 dias" cross={cross} />
-        <Shield3D position={[0, -0.35, 1.2 + (1 - shield) * 6]} rotation={[0.05, Math.sin(t * 0.9) * 0.2 + (1 - shield) * 2, 0]} scale={shield * 0.55} label="CDC" />
+        <Billboard3D position={[0, -0.15 + (1 - board) * -3, -0.8 - shield * 0.6]} rotation={[0, -0.15 + Math.sin(t) * 0.05, 0]} scale={0.95} text="CONTEMPLAÇÃO GARANTIDA!" sub="crédito em 5 dias" cross={cross} />
+        <Text3D text="PUBLICIDADE" at={enganosa - 2} exitAt={codigo - 4} position={[0, 2.05, -0.2]} size={0.4} mat="white" />
+        <Text3D text="ENGANOSA" at={enganosa + 3} exitAt={codigo - 4} position={[0, 1.5, -0.2]} size={0.5} mat="red" />
+        <Panel3D at={codigo} kicker="Código de Defesa do Consumidor" title="Proibida" body="É proibida toda publicidade enganosa." source="Lei nº 8.078/1990, art. 37" position={[0, 1.7, -0.3]} width={2.8} />
+        <Shield3D position={[0, -0.3, 1.2 + (1 - shield) * 6]} rotation={[0.05, Math.sin(t * 0.9) * 0.25 + (1 - shield) * 2, 0]} scale={shield * 0.55} label="CDC" />
       </Stage3D>
-      <Window from={enganosa} to={codigo - 4}>
-        <GoldTitle at={enganosa} lines={["PUBLICIDADE", "ENGANOSA"]} top={260} size={100} />
-      </Window>
-      <LawCard at={codigo} kicker="CÓDIGO DE DEFESA DO CONSUMIDOR" title="Proibida" body="É proibida toda publicidade enganosa." source="Lei nº 8.078/1990, art. 37" top={240} tone="gold" icon="scales" />
       <AlertPulse at={enganosa} duration={16} />
     </AbsoluteFill>
   );
