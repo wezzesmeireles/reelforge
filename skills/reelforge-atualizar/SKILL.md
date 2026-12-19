@@ -23,4 +23,4 @@ A versão instalada fica em `~/.claude/skills/reelforge/VERSION`. A mais nova é
 
    A versão nova é carregada na **próxima sessão** do Claude Code. Avise isso.
 
-O atualizador guarda a versão anterior em `~/.claude/skills/reelforge.bak-<data>` e mantém só o backup mais recente. Se o usuário tinha editado arquivos da skill, diga onde está esse backup.
+O atualizador guarda a versão anterior em `~/.claude/reelforge-backups/reelforge.bak-<data>` (fora da pasta de skills) e mantém só o backup mais recente. Se o usuário tinha editado arquivos da skill, diga onde está esse backup.

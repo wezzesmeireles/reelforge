@@ -12,7 +12,9 @@ curl -fsSL "https://github.com/$REPO/archive/refs/heads/main.tar.gz" | tar -xz -
 SRC="$(find "$TMP" -mindepth 1 -maxdepth 1 -type d | head -n 1)"
 
 if [ -d "$DEST" ]; then
-  BAK="$DEST.bak-$(date +%Y%m%d%H%M%S)"
+  # backup FORA da pasta de skills (senão o Claude carrega o backup como skill duplicada)
+  mkdir -p "$HOME/.claude/reelforge-backups"
+  BAK="$HOME/.claude/reelforge-backups/reelforge.bak-$(date +%Y%m%d%H%M%S)"
   mv "$DEST" "$BAK"
   printf '  \033[90m- versão anterior guardada em %s\033[0m\n' "$BAK"
 fi
@@ -23,7 +25,8 @@ cp -R "$SRC/skills/reelforge" "$DEST"
 rm -rf "$SKILLS/reelforge-atualizar"
 cp -R "$SRC/skills/reelforge-atualizar" "$SKILLS/reelforge-atualizar"
 # mantém só o backup mais recente
-ls -1d "$SKILLS"/reelforge.bak-* 2>/dev/null | sort -r | tail -n +2 | while read -r old; do rm -rf "$old"; done
+rm -rf "$SKILLS"/reelforge.bak-* 2>/dev/null || true
+ls -1d "$HOME/.claude/reelforge-backups"/reelforge.bak-* 2>/dev/null | sort -r | tail -n +2 | while read -r old; do rm -rf "$old"; done
 
 printf '  \033[32mOK\033[0m  ReelForge %s instalada em %s\n' "$(tr -d '[:space:]' < "$DEST/VERSION")" "$DEST"
 printf '      \033[90mpara atualizar depois: /reelforge-atualizar no Claude Code\033[0m\n\n'

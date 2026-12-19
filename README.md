@@ -164,7 +164,7 @@ curl -fsSL https://raw.githubusercontent.com/wezzesmeireles/reelforge/main/updat
 O atualizador:
 - compara a sua versão (arquivo `VERSION` da skill) com a última release do GitHub;
 - **só baixa se houver novidade**, e mostra o que mudou;
-- guarda a versão anterior num backup (fica só o mais recente).
+- guarda a versão anterior num backup em `~/.claude/reelforge-backups/` (fora da pasta de skills; fica só o mais recente).
 
 Para reinstalar mesmo assim, defina `REELFORGE_FORCE=1` antes do comando (no PowerShell: `$env:REELFORGE_FORCE = "1"`).
 
